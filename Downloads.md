@@ -18,8 +18,8 @@ For downloadable and on-line documentation, see:
 
 Drivers:
 
-  * [AX3 Driver (Windows) r5](http://github.com/digitalinteraction/openmovement/releases/download/AX3-driver-r5/AX3-Driver-Win-5.zip)
-  * [WAX3 Driver r2 (Windows)](http://github.com/digitalinteraction/openmovement/releases/download/WAX3-driver-r2/WAX3-Driver-Win-2.zip)
+  * [AX3 Driver (Windows) r5](http://github.com/digitalinteraction/openmovement/releases/download/AX3-Driver-r5/AX3-Driver-Win-5.zip)
+  * [WAX3 Driver r2 (Windows)](http://github.com/digitalinteraction/openmovement/releases/download/WAX3-Driver-r2/WAX3-Driver-Win-2.zip)
 
 
 ## Firmware Binaries ##
