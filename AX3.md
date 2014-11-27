@@ -30,7 +30,6 @@ The UK Biobank is a major national health resource funded by the Medical Researc
 In 2012 the UK Biobank committee decided to add longitudinal physical activity to the data collected from its participants. They chose to use the AX3 OpenMovement device (supplied on a commercial basis by [Axivity](www.axivity.com)). The devices were to collect 7-day data from the wrist of each participant and they used the AX3 API to develop their own study management system. The UK Biobank favoured the device over the others as it truly provides RAW un-filtered actigraphy data, is a fully well-documented open source product, is postal-friendly and is value for money. The data collection on the first 100K participants is scheduled to finish in Q2 2015.
 
 Links:
-
 * [Biobank site](http://www.ukbiobank.ac.uk/physical-activity-monitor/)
 
 * [Dr Tim Peakman discussing the Data](https://www.youtube.com/watch?v=7JxwqcCu-DY&feature=youtu.be)
@@ -53,6 +52,7 @@ Links:
 
 * [Mashable](http://mashable.com/2014/01/20/climbax-smart-wristbands-climbing/)
 
+Paper:
 * [Ladha, C., et al. ClimbAX: Skill Assessment for Climbing Enthusiasts. 2013 ACM Conference on Ubiquitous Computing.](https://di.ncl.ac.uk/publications/Ladha-et-al.-2013-ClimbAX-Skill-Assessment-for-Climbing-Enthusiasts.pdf)
 
 ### DogsLife Case Study ###
