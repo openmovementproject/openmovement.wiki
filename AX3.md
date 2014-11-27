@@ -59,7 +59,7 @@ Links:
 Paper: 
 * [Ladha, C., et al. Dog's Life: Wearable Activity Recognition for Dogs. 2013 ACM Conference on Ubiquitous Computing.](https://di.ncl.ac.uk/publications/Ladha-et-al.-2013-Dogs-Life-Wearable-Activity-Recognition-for-Dogs.pdf)
 
-### Selected Publications ###
+## Selected Publications ##
 Godfrey A., et al. _Variation of sensor location to assess gait in younger and older adults._ 2014 IEEE Journal of Biomedical and Health Informatics.
 
 Ladha, C., et al. _ClimbAX: Skill Assessment for Climbing Enthusiasts._ 2013 ACM Conference on Ubiquitous Computing.
