@@ -7,21 +7,15 @@ The AX3 sensor is based on a 16bit architecture using a PIC microcontroller. The
 
 ## Videos ##
 * [Walk around the AX3 hardware](https://www.youtube.com/watch?v=K-d7MJ0aN0w&list=PLC1bL6IftT9n4OTHR1XlHCsjc54-6bvpw&index=12)
-
 * [Configuration of AX3](https://www.youtube.com/watch?v=PYQoa3U-xNI&index=9&list=PLC1bL6IftT9n4OTHR1XlHCsjc54-6bvpw)
-
 * [Data capture using AX3](https://www.youtube.com/watch?v=aX1jCFBgqBo&index=3&list=PLC1bL6IftT9n4OTHR1XlHCsjc54-6bvpw)
-
 * [Data download and conversion using AX3](https://www.youtube.com/watch?v=BZ7JzzOrifg&index=7&list=PLC1bL6IftT9n4OTHR1XlHCsjc54-6bvpw)
 
 ## Resources ##
-* [AX3 Drivers](http://github.com/digitalinteraction/openmovement/releases/download/AX3-Driver-r5/AX3-Driver-Win-5.zip)
-
-* [AX3 Configuration Manager (OM GUI)](http://github.com/digitalinteraction/openmovement/releases/download/AX3-Device-Manager-v20/AX3-GUI-beta-20.zip)
-
-* [AX3 API (blank)]()
-
-* [AX3 Analysis (blank)]()
+* [Drivers](http://github.com/digitalinteraction/openmovement/releases/download/AX3-Driver-r5/AX3-Driver-Win-5.zip)
+* [Configuration Manager (OM GUI)](http://github.com/digitalinteraction/openmovement/releases/download/AX3-Device-Manager-v20/AX3-GUI-beta-20.zip)
+* [API (blank)]()
+* [Analysis (blank)]()
 
 ## Case Studies ##
 ### Biobank Case Study
@@ -31,9 +25,7 @@ In 2012 the UK Biobank committee decided to add longitudinal physical activity t
 
 Links:
 * [Biobank site](http://www.ukbiobank.ac.uk/physical-activity-monitor/)
-
 * [Dr Tim Peakman discussing the Data](https://www.youtube.com/watch?v=7JxwqcCu-DY&feature=youtu.be)
-
 * [Showcase Data](http://biobank.ctsu.ox.ac.uk/crystal/field.cgi?id=90001)
 
 ### ClimbAX Case Study ###
@@ -47,9 +39,7 @@ The work of ClimbAX was presented at the International Conference on Pervasive a
 
 Links:
 * [ClimbAX Web page](http://www.climbax.co.uk)
-
 * [NewScientist Write-up](http://www.newscientist.com/article/dn24204-wristband-monitors-your-rockclimbing-prowess.html#.VHW-TJOsXiI)
-
 * [Mashable](http://mashable.com/2014/01/20/climbax-smart-wristbands-climbing/)
 
 Paper:
@@ -64,7 +54,6 @@ DogsLife utilised an AX3 device mounted on a regular dog collar. From the data, 
 
 Links:
 * [Guardian Write-up](http://www.guardian-series.co.uk/uk_national_news/10722746.Dog_s_mood_may_show_owner_needs_aid/?ref=rss)
-
 * [Daily Mail](http://www.dailymail.co.uk/sciencetech/article-2449267/How-dogs-collar-help-save-masters-life-Device-indicate-elderly-owners-unwell.html)
 
 Paper: 
