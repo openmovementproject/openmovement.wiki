@@ -18,4 +18,4 @@ external links
 
 off the shelf
 ============
-If you are interested in using the technologies behind Open Movement, but seek support under commercial terms, our approved distributor is [Axivity](http://www.axivity.com). Axivity is able to provide sensors from stock and can help with system integration and customisation of Open Movement. 
+If you are interested in using the technologies behind Open Movement, but seek support under commercial terms, our approved distributor is [**Axivity**](http://www.axivity.com). Axivity is able to provide sensors from stock and can help with system integration and customisation of Open Movement. 
