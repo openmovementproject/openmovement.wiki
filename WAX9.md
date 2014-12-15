@@ -24,13 +24,14 @@ Links:
 * [Factsheet](http://www.pkm.kit.edu/downloads/Datenblatt_Schreiben_ohne_Tastatur_DE_FINAL.pdf)
 * [Concept video](http://video.golem.de/mobil/12654/airwriting-(cebit-2014).html)
 * [Daily Mail Review](http://www.dailymail.co.uk/sciencetech/article-2282911/The-end-keyboard-pen--Groundbreaking-airwriting-glove-lets-write-mid-air.html)
+
 <!--
 ### Dressage Case Study ###
 
 ### TOUCHI Case Study ###
 
-### SwipeID Case Study ###
--->
+### SwipeID Case Study ### -->
+
 ## Selected Publications ##
 Stein, S., et al. _Combining Embedded Accelerometers with Computer Vision for Recognizing Food Preparation Activities._ 2013 ACM Conference on Ubiquitous Computing. ACM.
 
