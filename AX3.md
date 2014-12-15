@@ -1,7 +1,7 @@
-# OpenMovement - AX3 Movement logging sensors #
+# AX3 - A tri-axial logging accelerometer #
 
 ## Abstract ##
-The AX3 is a miniature logging accelerometer. It has onboard memory, a microcontroller, a MEMS sensor and a Real Time Clock (RTC). The AX3 was designed for a range of applications ranging from clinical and health research to human movement science and is now globally adopted for these applications.
+The AX3 is a miniature logging accelerometer. It has onboard memory, a microcontroller, a MEMS sensor and a Real Time Clock (RTC). The AX3 was designed for a range of applications ranging from clinical and health research to human movement science and is now globally adopted for these applications. The AX3 also includes a temperature and light sensor.
 
 The AX3 sensor is based on a 16bit architecture using a PIC microcontroller. The firmware supports a serial based API (over USB port) and logs its data to an open format file (.CWA continuous wave accelerometry). Each file supports the ability to add metadata, record device configurations as well as error detection and single bit error-correction. 
 
