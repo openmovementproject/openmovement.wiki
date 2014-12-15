@@ -1,21 +1,20 @@
-# OpenMovement - WAX9 Wireless IMU #
+# WAX9: a streaming 9-axis IMU #
 
-## Abstract ##
-The WAX9 is Bluetooth compatible multi-sensory platform. It boasts a 3-axis accelerometer, gyro and magnetometer as well as a temperature and pressure sensor. The WAX9 was developed with a wide range of applications in mind ranging from digital interaction to biomechanics research.
+The WAX9 is Bluetooth compatible multi-sensory platform. It boasts a 3-axis accelerometer, gyro and magnetometer as well as a temperature and barometric pressure sensor. The WAX9 was developed with a wide range of applications in mind ranging from digital interaction to biomechanics research.
 
 The WAX9 sensor is based on an ultra-low power 16bit architecture using a PIC micro-controller. The firmware supports a serial based API (accessible over Bluetooth or USB) and transmitted data can be formatted in a variety of ASCII or binary encoded formats. The WAX9 API also supports sensitivity and sample rate configuration of each sensor stream leading to a fully application specific solution.
 
 ## Videos ##
 * [Walk around the WAX9 hardware (blank)]()
-* [Configuration of WAX9 (blank)]()
-* [Data Capture using WAX9 (blank)]()
+* [Configuration of WAX9 (#)]()
+* [Data Capture using WAX9 (#)]()
 
 ## Resources ##
-* [Drivers (blank)]()
+* [Drivers (#)]()
 * [Device Manager](http://github.com/digitalinteraction/openmovement/releases/download/WAX9-Utilities/WAX9-Utils-Win.zip)
-* [API (blank)]()
+* [API (blank)](#)
 * [Android App](https://play.google.com/store/apps/details?id=com.rt.WAXBlue)
-* [iOS App (blank)]()
+* [iOS App (blank)](#)
 
 ## Case Studies ##
 ### Airwriting Case Study
@@ -25,13 +24,13 @@ Links:
 * [Factsheet](http://www.pkm.kit.edu/downloads/Datenblatt_Schreiben_ohne_Tastatur_DE_FINAL.pdf)
 * [Concept video](http://video.golem.de/mobil/12654/airwriting-(cebit-2014).html)
 * [Daily Mail Review](http://www.dailymail.co.uk/sciencetech/article-2282911/The-end-keyboard-pen--Groundbreaking-airwriting-glove-lets-write-mid-air.html)
-
+<!--
 ### Dressage Case Study ###
 
 ### TOUCHI Case Study ###
 
 ### SwipeID Case Study ###
-
+-->
 ## Selected Publications ##
 Stein, S., et al. _Combining Embedded Accelerometers with Computer Vision for Recognizing Food Preparation Activities._ 2013 ACM Conference on Ubiquitous Computing. ACM.
 
