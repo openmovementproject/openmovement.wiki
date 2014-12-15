@@ -1,4 +1,4 @@
-# AX3 - a 3-axis logging accelerometer #
+# AX3 - 3-axis logging accelerometer #
 
 ## Abstract ##
 The AX3 is a miniature logging accelerometer. It has onboard memory, a microcontroller, a MEMS sensor and a Real Time Clock (RTC). The AX3 was designed for a range of applications ranging from clinical and health research to human movement science and is now globally adopted for these applications. The AX3 also includes a temperature and light sensor.
