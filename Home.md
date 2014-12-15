@@ -2,7 +2,7 @@ The Open Movement project is a collection of hardware and software developed und
 
 The Open Movement repository exists as a set of sub-projects with interlinked dependancies. The major components in this repository are:
 
-* AX3 - A logging tri-axial accelerometer
+* [AX3](https://github.com/digitalinteraction/openmovement/wiki/AX3)
 * AX9 - A logging IMU with Bluetooth capability (accelerometer, gyro and magnetometer)
 * WAX3 - A 802.15.4 based wireless streaming accelerometer
 * WAX9 - A Bluetooth compatible wireless streaming IMU (accelerometer, gyro, magnetometer)
