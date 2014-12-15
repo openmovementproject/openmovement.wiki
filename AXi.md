@@ -1,6 +1,6 @@
-# Open Movement - AXi '9-Axis' wireless and logging device with display. #
+# AXi: A logging IMU with intervention capabilities #
 
-The AXi device allow '9-axis' (triaxial accelerometer, gyroscope and magnetometer) movement data to be recorded onboard or wirlessly streamed and analyzed in real-time.  The devices also feature an OLED display.
+The AXi device is a logging IMU (triaxial accelerometer, gyroscope and magnetometer) with a difference; it also has a vibration motor, bluetooth compatible radio and enough processing power to do basic on-board processing. The device has been designed for projects that need to "alert" the user as well as record/stream sensor data.
 
 <!-- ## Links ##
   * [Documentation Documentation]
