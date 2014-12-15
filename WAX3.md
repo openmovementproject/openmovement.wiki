@@ -1,4 +1,4 @@
-# Open Movement - WAX3 Wireless accelerometers #
+# WAX3 - Wireless 3-Axis Accelerometer #
 
 The WAX3 wireless accelerometers allow movement data to be recorded and analyzed in real-time.  They can be used for decision making, control and lab-based experimentation.  Their ease of use and size makes them ideal for embedding into everyday objects.
 
