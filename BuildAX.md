@@ -1,4 +1,4 @@
-# BuildAX; wireless building monitoring system#
+# BuildAX: wireless building monitoring system#
 
 The BuildAX system comprises of a Logger/Router/Server (LRS) station that talks to wireless environment (ENV) sensors. The LRS station has logging capabilities (to an SD card) as well as a rich set of web accessible features. Each ENV node includes a precision temperature, humidity, light and PIR sensors. Nodes communicate on a low-power 433MHz band which is designed to penetrate walls and windows much more efficiently than a WiFi based system. 
 
