@@ -1,4 +1,7 @@
-# AX3: a 3-axis logging accelerometer #
+# AX3: A 3-axis logging accelerometer #
+![AX3](http://www.axivity.com/om_github_assets/AX3_no_logo_small.png)
+
+***
 
 ## Abstract ##
 The AX3 is a miniature logging accelerometer. It has onboard memory, a microcontroller, a MEMS sensor and a Real Time Clock (RTC). The AX3 was designed for a range of applications ranging from clinical and health research to human movement science and is now globally adopted for these applications. The AX3 also includes a temperature and light sensor.
@@ -18,7 +21,7 @@ The AX3 sensor is based on a 16bit architecture using a PIC microcontroller. The
 * [Analysis (blank)]()
 
 ## Case Studies ##
-### Biobank Case Study
+### UK Biobank
 The UK Biobank is a major national health resource funded by the Medical Research Council, Welcome Trust, Scottish Government and Northwest Regional Development Agency. The organisation has the aim of improving the prevention, diagnosis and treatment of major life threatening diseases including cancer, heart disease, strokes, diabetes, arthritis, eye-disorders, depression and forms of dementia. The UK Biobank has a 500,000 strong cohort aged between 40-69 in 2006-2010. The cohort was recruited from all over the UK and from no particular socio-economic background. From this cohort, the UK Biobank has collected biological samples including blood, saliva and urine. They are also actively tracking participants’ health over the study period.
 
 In 2012 the UK Biobank committee decided to add longitudinal physical activity to the data collected from its participants. They chose to use the AX3 OpenMovement device (supplied on a commercial basis by [Axivity](www.axivity.com)). The devices were to collect 7-day data from the wrist of each participant and they used the AX3 API to develop their own study management system. The UK Biobank favoured the device over the others as it truly provides RAW un-filtered actigraphy data, is a fully well-documented open source product, is postal-friendly and is value for money. The data collection on the first 100K participants is scheduled to finish in Q2 2015.
@@ -28,7 +31,7 @@ Links:
 * [Dr Tim Peakman discussing the Data](https://www.youtube.com/watch?v=7JxwqcCu-DY&feature=youtu.be)
 * [Showcase Data](http://biobank.ctsu.ox.ac.uk/crystal/field.cgi?id=90001)
 
-### ClimbAX Case Study ###
+### ClimbAX: Rock Climbing Skill Assesment ###
 The sport of climbing is increasing in popularity and is enjoyed as a recreational activity across the globe. In 2013 it was considered for Olympic inclusion and in 2014 was demonstrated to the Paralympic Committee. 
 
 There are several categories of climbing; each with their own set of ethics, equipment types and focus. General speaking through, climbing involves traversing a wall (man-made or natural) using elements of agility, strength and balance. Each of these attributes can be trained and thus regimes and schemes exist to do so.
@@ -45,7 +48,7 @@ Links:
 Paper:
 * [Ladha, C., et al. ClimbAX: Skill Assessment for Climbing Enthusiasts. 2013 ACM Conference on Ubiquitous Computing.](https://di.ncl.ac.uk/publications/Ladha-et-al.-2013-ClimbAX-Skill-Assessment-for-Climbing-Enthusiasts.pdf)
 
-### DogsLife Case Study ###
+### DogsLife: Behaviour Recognition in Dogs###
 Dogs have lived alongside humans for thousands of years and are often considered to be "man’s best friend". In modern day society, dogs play a variety of roles from assisting people, locating dangerous or prohibited items, but the largest population of pooch's are companion animals. 
 
 With today’s technology, a variety of products exist to help people track their own health; fit-bit's, fuel bands, Garmins etc. There also exists a large body of work that attempt to give granular predictions of various behaviours (for example Ploetz et al attempted to classify severe behaviour in autistic children [(link)](https://www.google.co.uk/url?sa=t&rct=j&q=&esrc=s&source=web&cd=1&cad=rja&uact=8&ved=0CCEQFjAA&url=http%3A%2F%2Fhomepages.cs.ncl.ac.uk%2Fpatrick.olivier%2Fproblem-behaviour.pdf&ei=BL11VIK4CePC7gb9kYAI&usg=AFQjCNFaX6rD9nmv92n4yy2IFl0psgC2uA&sig2=-SLJ7kaKmCm5KRQUNp35JQ&bvm=bv.80642063,d.ZGU)). DogsLife was an investigation to how well it was possible to give fine grained behaviour analysis of canine behaviours.
