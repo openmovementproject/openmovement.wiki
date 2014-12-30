@@ -18,7 +18,7 @@ Quick Wiki Links
 
 External Links
 ============
-[**Open Movement YouTube Channel**](https://www.youtube.com/channel/UCppN19v-D7q2LR1_LSYUN0w)  - Lots of getting started videos and tutorials.
+[**Open Movement YouTube Channel**](https://www.youtube.com/channel/UCppN19v-D7q2LR1_LSYUN0w/playlists)  - Lots of getting started videos and tutorials.
 
 Off The Shelf
 ============
