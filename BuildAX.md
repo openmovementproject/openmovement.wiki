@@ -10,7 +10,7 @@ The devices can be rapidly deployed to enable low cost built environment monitor
 
 ***
 ### Documentation 
-* [WEB Based Documentation](http://cdn.rawgit.com/digitalinteraction/openmovement/master/docs/buildax/site/index.html) (web-based)
+* [Developer Documentation](http://digitalinteraction.github.io/openmovement/buildax/site/) (web-based)
 
 ***
 
