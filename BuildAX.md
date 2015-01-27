@@ -29,4 +29,4 @@ Clarke, J., et al. _Pervasive Sensing as a Mechanism for the Effective Control o
 
 Khan, A., et al. _Occupancy Monitoring using Environmental & Context Sensors and a Hierarchical Analysis Framework._ ACM International Conference on Embedded Systems For Energy-Efficient Buildings, 2014, At Memphis, USA.
 
-Khan, A., et al. _The Break-Time Barometer -- An Exploratory System for Workplace Break-time Social Awareness._ ACM International Conference on Ubiquitous Computing, 2013, At Zurich, Switzerland.
+Kirkham, R., et al. _The Break-Time Barometer -- An Exploratory System for Workplace Break-time Social Awareness._ ACM International Conference on Ubiquitous Computing, 2013, At Zurich, Switzerland.
