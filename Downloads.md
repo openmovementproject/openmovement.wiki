@@ -2,7 +2,7 @@
 
 ## AX3
 
-* [AX3 GUI setup/download tool](https://raw.githubusercontent.com/digitalinteraction/openmovement/master/Downloads/AX3/AX3-GUI-beta-20.zip)  
+* [[AX3 GUI setup/download tool|AX3 GUI]]
 
 * (Included in the GUI) [AX3 Driver](https://raw.githubusercontent.com/digitalinteraction/openmovement/master/Downloads/AX3/AX3-Driver-Win-5.zip)
 
