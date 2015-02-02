@@ -13,9 +13,9 @@
 
 ## WAX3
 
-* [WAX3 Driver](https://raw.githubusercontent.com/digitalinteraction/openmovement/master/Downloads/WAX3/WAX3-Driver-Win-2)
+* [WAX3 Driver](https://raw.githubusercontent.com/digitalinteraction/openmovement/master/Downloads/WAX3/WAX3-Driver-Win-2.zip)
 
-* [WAX3 Utilities](https://raw.githubusercontent.com/digitalinteraction/openmovement/master/Downloads/WAX3/WAX3-Utils-Win-2)
+* [WAX3 Utilities](https://raw.githubusercontent.com/digitalinteraction/openmovement/master/Downloads/WAX3/WAX3-Utils-Win-2.zip)
 
 * [WAX3 Developer Guide](https://raw.githubusercontent.com/digitalinteraction/openmovement/master/Downloads/WAX3/WAX3DeveloperGuide.pdf)
 
@@ -24,7 +24,7 @@
 
 ## WAX9
 
-* [WAX9 Utilities](https://raw.githubusercontent.com/digitalinteraction/openmovement/master/Downloads/WAX9/WAX9-Utils-Win)
+* [WAX9 Utilities](https://raw.githubusercontent.com/digitalinteraction/openmovement/master/Downloads/WAX9/WAX9-Utils-Win.zip)
 
 * [WAX9 Developer Guide](https://raw.githubusercontent.com/digitalinteraction/openmovement/master/Downloads/WAX9/WAX9DeveloperGuide.pdf)
 
