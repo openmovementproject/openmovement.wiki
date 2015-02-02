@@ -8,7 +8,7 @@
 
 * (Included in the GUI) [AX3 Utilities](https://raw.githubusercontent.com/digitalinteraction/openmovement/master/Downloads/AX3/AX3-Utils-Win-3.zip)
 
-* [AX3 Firmware](https://raw.githubusercontent.com/digitalinteraction/openmovement/master/Downloads/AX3/AX3-1.7-Firmware-44.zip)
+* [[AX3 Firmware]]
 
 
 ## WAX3
