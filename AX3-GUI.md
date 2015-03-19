@@ -10,6 +10,33 @@ The OMGUI software is a lightweight application designed to provide the followin
 This document is intended as a guide to get to grips using the OMGUI software; learn about its features; and serve as a technical reference document.
 
 ---------------------------------------------------
+#Downloading and Installing
+The OMGUI software is available from the open source GitHub repository:
+
+   * [OM GUI V28 for Windows](https://github.com/digitalinteraction/openmovement/releases/download/AX3-OmGui-v28/AX3-GUI-28.zip)
+<!--
+   * [Release page for AX3 OM GUI V28](https://github.com/digitalinteraction/openmovement/releases/tag/AX3-OmGui-v28)
+   * [(Repos link) AX3 GUI](https://github.com/digitalinteraction/openmovement/releases/download/AX3-OmGui-v28/AX3-GUI-28.zip)
+-->
+
+The software has an inbuilt facility to update itself for major releases as well as updating connected devices to the latest available firmware.
+
+The system requirements for the OMGUI software are as follows:
+
++ Windows PC with XP SP3 or later operating system
++ .NET Framework v3.5 or later
++ 1GB RAM memory
++ 5GB HDD space
+
+To connect with a sensor you will need to install the drivers as well as the software. These drivers come pre-packaged with the OMGUI software and are preconfigured to install as default during the installation process. 
+
+To install the software, just click the installer package.
+
+>**NOTE**: Administrator privileges may be required to install software if you are using a profiled or networked computer. The default location for installation is C:\Program Files but this can be changed to suit user or system needs.
+
+>**NOTE**: The OMGUI software uses My Documents as a default working folder location. If you require other users to be able to view data files, consider using a shared or network drive location as the Working Folder.
+
+---------------------------------------------------
 
 #Quick Start
 This section explains how to configure you device with the default settings and start collecting data. The default settings for configuration are:
@@ -66,27 +93,6 @@ Files generated in using the __Export__ function will appear in the __Working Fo
 ")
 
 It is important to note that files exported to CSV format may become very large. Typically Excel can only handle a few hours or data before it struggles. For multi-day recordings, the user should consider working directly with the binary files if developing algorithms, or if the user is happy with one of the existing inbuilt algorithms in the software, using summary measures. These will be covered later in this document.
-
----------------------------------------------------
-#Downloading and Installing
-The OMGUI software may be downloaded [here](https://github.com/digitalinteraction/openmovement/releases/download/AX3-OmGui-v28/AX3-GUI-28.zip)
-
-The software has an inbuilt facility to update itself for major releases as well as updating connected devices to the latest available firmware.
-
-The system requirements for the OMGUI software are as follows:
-
-+ Windows PC with XP SP3 or later operating system
-+ .NET Framework v3.5 or later
-+ 1GB RAM memory
-+ 5GB HDD space
-
-To connect with a sensor you will need to install the drivers as well as the software. These drivers come pre-packaged with the OMGUI software and are preconfigured to install as default during the installation process. 
-
-To install the software, just click the installer package.
-
->**NOTE**: Administrator privileges may be required to install software if you are using a profiled or networked computer. The default location for installation is C:\Program Files but this can be changed to suit user or system needs.
-
->**NOTE**: The OMGUI software uses My Documents as a default working folder location. If you require other users to be able to view data files, consider using a shared or network drive location as the Working Folder.
 
 ---------------------------------------------------
 
