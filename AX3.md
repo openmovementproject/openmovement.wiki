@@ -15,7 +15,6 @@ The AX3 sensor is based on a 16bit architecture using a PIC microcontroller. The
 * [Data download and conversion using AX3](https://www.youtube.com/watch?v=BZ7JzzOrifg&index=7&list=PLC1bL6IftT9n4OTHR1XlHCsjc54-6bvpw)
 
 ### Resources
-* [Drivers](http://github.com/digitalinteraction/openmovement/releases/download/AX3-Driver-r5/AX3-Driver-Win-5.zip)
 * [Configuration Manager (OM GUI)](https://github.com/digitalinteraction/openmovement/wiki/AX3-GUI)
 * [Device API (Website)](http://openmovement.googlecode.com/svn/docs/omapi/html/index.html)
 * [Physical Activity Analysis (Matlab Code)](https://github.com/digitalinteraction/openmovement/tree/master/Software/Analysis/Matlab)
@@ -28,7 +27,7 @@ The UK Biobank is a major national health resource funded by the Medical Researc
 
 In 2012 the UK Biobank committee decided to add longitudinal physical activity to the data collected from its participants. They chose to use the AX3 OpenMovement device (supplied on a commercial basis by [Axivity](www.axivity.com)). The devices were to collect 7-day data from the wrist of each participant and they used the AX3 API to develop their own study management system. The UK Biobank favoured the device over the others as it truly provides RAW un-filtered actigraphy data, is a fully well-documented open source product, is postal-friendly and is value for money. The data collection on the first 100K participants is scheduled to finish in Q2 2015.
 
-**Links**
+**External Links**
 * [Biobank site](http://www.ukbiobank.ac.uk/physical-activity-monitor/)
 * [Dr Tim Peakman discussing the Data](https://www.youtube.com/watch?v=7JxwqcCu-DY&feature=youtu.be)
 * [Showcase Data](http://biobank.ctsu.ox.ac.uk/crystal/field.cgi?id=90001)
