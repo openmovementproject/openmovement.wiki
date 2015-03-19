@@ -1,4 +1,4 @@
-![OMGUI Software](./img/omgui_window.jpg "OMGUI Software")
+![OMGUI Software](https://raw.githubusercontent.com/digitalinteraction/openmovement/master/Docs/omgui/img/omgui_window.jpg "OMGUI Software")
 
 The OMGUI software is a lightweight application designed to provide the following functionality:
 
@@ -10,14 +10,66 @@ The OMGUI software is a lightweight application designed to provide the followin
 This document is intended as a guide to get to grips using the OMGUI software; learn about its features; and serve as a technical reference document.
 
 ---------------------------------------------------
-#Downloading and Installing
-The OMGUI software may be downloaded:
 
-   * [OM GUI V28 for Windows](https://github.com/digitalinteraction/openmovement/releases/download/AX3-OmGui-v28/AX3-GUI-28.zip)
-<!--
-   * [Release page for AX3 OM GUI V28](https://github.com/digitalinteraction/openmovement/releases/tag/AX3-OmGui-v28)
-   * [(Repos link) AX3 GUI](https://github.com/digitalinteraction/openmovement/releases/download/AX3-OmGui-v28/AX3-GUI-28.zip)
--->
+#Quick Start
+This section explains how to configure you device with the default settings and start collecting data. The default settings for configuration are:
+
++ 100Hz logging
++ Range ±8g
++ Start logging on sensor disconnect. 
+
+This section then proceeds to cover downloading data and exporting to a CSV with timestamps formatted in Excel format. For more in depth instructions and explanations, please read the relevant sections of this manual.
+
+>**NOTE**: This section assumes the latest release of OMGUI software is installed correctly.
+
+##Configure device
+
+Connect the device and ensure it appears in the __Device Browser Pane__.
+
+![connect sensor to computer](https://raw.githubusercontent.com/digitalinteraction/openmovement/master/Docs/omgui/img/puck_to_computer.jpg "connect sensor to computer")
+
+![device appears in __Device Browser Pane__](https://raw.githubusercontent.com/digitalinteraction/openmovement/master/Docs/omgui/img/device_connected.jpg "device appears in Device Browser Pane")
+
+##Clear any existing data
+To remove any existing data that may be stored on the device, ensure the device is highlighted in the __Device Browser Pane__ and left click the __Clear__ button in the __Device Toolbar__.
+
+##Configure the sensor to record
+The sensor may be set to record in a variety of ways (covered later in this manual). For default operation, ensure the __Recording Window__ is configured as shown. 
+
+![the __Recording Window__](https://raw.githubusercontent.com/digitalinteraction/openmovement/master/Docs/omgui/img/recording_dialogue.jpg "default setting in the Recording Window")
+
+>**NOTE**: The warning window is there to highlight any potential problems that the current settings may have on the recording.
+
+>**NOTE**: On clicking OK, the device time will be synchronized to the PC time
+
+##Collecting Data
+Once configured, click the __OK__ button to set the configuration. At this stage the device browser pane will show that the device is set to “Always” record. The device can now be disconnected and it will start recording immediately.
+
+![sensor set to allways record](https://raw.githubusercontent.com/digitalinteraction/openmovement/master/Docs/omgui/img/always_recording.jpg "sensor set to always record")
+
+##Downloading the data
+After the recording period the next step is to download the data from the device. To accomplish this, plug the device in to the USB port of the computer and wait for it to appear in the __Device Browser Pane__. Next click the Download button in the __Device Toolbar__. The file then start to download to your working folder. Once downloaded the file will appear in the __Local Files Pane__. 
+
+The data file is stored in an __.CWA__ binary format. This format is not compatible with Excel or other third party software. To get it in a more friendly format it must first be converted using the __Export__ function.
+
+##Exporting to a comma separated value (.CSV) file
+In order to use the raw data with a third party software package such as Excel, it must first be converted into a suitable format. This can be done using the __Export Window__. To instigate this, select the file in the __Files Tab__ within the Local Files Pane and click __Export__ button.
+
+The following window will appear. Set the configuration as shown below and click the OK button to generate the file.
+
+![default settings in CSV Export Window](https://raw.githubusercontent.com/digitalinteraction/openmovement/master/Docs/omgui/img/export_dialogue.jpg "default settings in CSV Export Window")
+
+##Using Exported data
+Files generated in using the __Export__ function will appear in the __Working Folder__. To open the __Working Folder__, click the button shown below as the side of the __Local Files Pane__.
+
+![open working folder button](https://raw.githubusercontent.com/digitalinteraction/openmovement/master/Docs/omgui/img/open_working_folder.jpg "open working folder button
+")
+
+It is important to note that files exported to CSV format may become very large. Typically Excel can only handle a few hours or data before it struggles. For multi-day recordings, the user should consider working directly with the binary files if developing algorithms, or if the user is happy with one of the existing inbuilt algorithms in the software, using summary measures. These will be covered later in this document.
+
+---------------------------------------------------
+#Downloading and Installing
+The OMGUI software may be downloaded [here](https://github.com/digitalinteraction/openmovement/releases/download/AX3-OmGui-v28/AX3-GUI-28.zip)
 
 The software has an inbuilt facility to update itself for major releases as well as updating connected devices to the latest available firmware.
 
@@ -38,69 +90,11 @@ To install the software, just click the installer package.
 
 ---------------------------------------------------
 
-#Quick Start
-This section explains how to configure you device with the default settings and start collecting data. The default settings for configuration are:
-
-+ 100Hz logging
-+ Range ±8g
-+ Start logging on sensor disconnect. 
-
-This section then proceeds to cover downloading data and exporting to a CSV with timestamps formatted in Excel format. For more in depth instructions and explanations, please read the relevant sections of this manual.
-
->**NOTE**: This section assumes the latest release of OMGUI software is installed correctly.
-
-##Configure device
-
-Connect the device and ensure it appears in the __Device Browser Pane__.
-
-![connect sensor to computer](./img/puck_to_computer.jpg "connect sensor to computer")
-
-![device appears in __Device Browser Pane__](./img/device_connected.jpg "device appears in Device Browser Pane")
-
-##Clear any existing data
-To remove any existing data that may be stored on the device, ensure the device is highlighted in the __Device Browser Pane__ and left click the __Clear__ button in the __Device Toolbar__.
-
-##Configure the sensor to record
-The sensor may be set to record in a variety of ways (covered later in this manual). For default operation, ensure the __Recording Window__ is configured as shown. 
-
-![the __Recording Window__](./img/recording_dialogue.jpg "default setting in the Recording Window")
-
->**NOTE**: The warning window is there to highlight any potential problems that the current settings may have on the recording.
-
->**NOTE**: On clicking OK, the device time will be synchronized to the PC time
-
-##Collecting Data
-Once configured, click the __OK__ button to set the configuration. At this stage the device browser pane will show that the device is set to “Always” record. The device can now be disconnected and it will start recording immediately.
-
-![sensor set to allways record](./img/always_recording.jpg "sensor set to always record")
-
-##Downloading the data
-After the recording period the next step is to download the data from the device. To accomplish this, plug the device in to the USB port of the computer and wait for it to appear in the __Device Browser Pane__. Next click the Download button in the __Device Toolbar__. The file then start to download to your working folder. Once downloaded the file will appear in the __Local Files Pane__. 
-
-The data file is stored in an __.CWA__ binary format. This format is not compatible with Excel or other third party software. To get it in a more friendly format it must first be converted using the __Export__ function.
-
-##Exporting to a comma separated value (.CSV) file
-In order to use the raw data with a third party software package such as Excel, it must first be converted into a suitable format. This can be done using the __Export Window__. To instigate this, select the file in the __Files Tab__ within the Local Files Pane and click __Export__ button.
-
-The following window will appear. Set the configuration as shown below and click the OK button to generate the file.
-
-![default settings in CSV Export Window](./img/export_dialogue.jpg "default settings in CSV Export Window")
-
-##Using Exported data
-Files generated in using the __Export__ function will appear in the __Working Folder__. To open the __Working Folder__, click the button shown below as the side of the __Local Files Pane__.
-
-![open working folder button](./img/open_working_folder.jpg "open working folder button
-")
-
-It is important to note that files exported to CSV format may become very large. Typically Excel can only handle a few hours or data before it struggles. For multi-day recordings, the user should consider working directly with the binary files if developing algorithms, or if the user is happy with one of the existing inbuilt algorithms in the software, using summary measures. These will be covered later in this document.
-
----------------------------------------------------
-
 #Software Features
 
 ##Interface orientation
 
-![OMGUI interface orientation](./img/interface_orientation.jpg "OMGUI interface orientation")
+![OMGUI interface orientation](https://raw.githubusercontent.com/digitalinteraction/openmovement/master/Docs/omgui/img/interface_orientation.jpg "OMGUI interface orientation")
 
 1. __Device Toolbar__
 2. __Device Browser Pane__
@@ -146,7 +140,7 @@ With a device in the __Device Browser Pane__ selected, the buttons on the __Devi
 + **Record.** This button is used to configure the device to record. The button brings up the __Recording Window__:
 
 
-![Recording Window](./img/numbered_recording_dialogue.jpg "default settings in CSV Export Window")
+![Recording Window](https://raw.githubusercontent.com/digitalinteraction/openmovement/master/Docs/omgui/img/numbered_recording_dialogue.jpg "default settings in CSV Export Window")
 
 1. **Recording Session ID.** This field provides utility to mark the recording with a unique ID. This is useful in studies where patient data needs to be anonymized as the ID can be linked to a patient record.
 
@@ -210,7 +204,7 @@ This operation can be used to convert a binary file into a CSV file format with 
 ###Export Raw CSV
 The __Export Raw__ option has a separate window where a chosen destination can be selected and variety of export options can be selected:
 
-![settings in CSV Export Window](./img/numbered_export_dialogue.jpg "settings in CSV Export Window")
+![settings in CSV Export Window](https://raw.githubusercontent.com/digitalinteraction/openmovement/master/Docs/omgui/img/numbered_export_dialogue.jpg "settings in CSV Export Window")
 
 The following options are available on the __Export Raw Window__
 1. **Output File Path**. This is the location where the output file will be placed. The user must have write privileges to this location.
@@ -241,7 +235,7 @@ The __Analysis Toolbar__ provides the user fast provision to work with a selecti
 ##Standard Vector Magnitude (SVM)
 The Standard Vector Magnitude (SVM) has been shown to be a useful measure for working with when axis specific information is not required. The SVM can be calculated in conjunction with or without a bandpass filter. Options for using the SVM calculation are now explained:
 
-![SVM calculator window](./img/numbered_svm_dialogue.jpg "SVM calculator window")
+![SVM calculator window](https://raw.githubusercontent.com/digitalinteraction/openmovement/master/Docs/omgui/img/numbered_svm_dialogue.jpg "SVM calculator window")
 
 1. **Epoch.** This is the length of time each SVM integration is made over. Default is 60 seconds. If an epoch size is selected that is greater than the recording length, the resulting file generated will have no entries in it.
 
@@ -283,7 +277,7 @@ When using the accelerometers to measure physical activity, time spent in specif
 
 To provide utility of converting accelerometry data into METS for specific population groups and for specific mounting sites of the sensor, the following interface is provided.
 
-![cut-points calculator window](./img/cutpoints_dialogue.jpg "cut-points calculator window")
+![cut-points calculator window](https://raw.githubusercontent.com/digitalinteraction/openmovement/master/Docs/omgui/img/cutpoints_dialogue.jpg "cut-points calculator window")
 
 This algorithm is based on that proposed in [1], which takes an abs(SVM-1) values at 80Hz summed over 60 seconds.  Our implementation compares the mean SVM over 60 seconds against 'cut points' which divide the results into time spent in activity levels: sedentary (< 1.5 METS), light (>= 1.5 METS, < 4
 METS), moderate (>= 4 METS, < 7 METS), and vigorous (>=7 METS). The results are summed over user-defined multiples of the 1-minute epoch.
@@ -291,7 +285,7 @@ METS), moderate (>= 4 METS, < 7 METS), and vigorous (>=7 METS). The results are 
 ##Wear Time Validation (WTV)
 The wear time validation (WTV) algorithm is designed to give a high level view if the device has been worn or not. It is unspecific to mounting site and based on the accelerometer readings. A screen-shot of the interface is give below.
 
-![WTV calculator window](./img/wtv_dialogue.jpg "WTV calculator window")
+![WTV calculator window](https://raw.githubusercontent.com/digitalinteraction/openmovement/master/Docs/omgui/img/wtv_dialogue.jpg "WTV calculator window")
 
 The algorithm is based on the method proposed in [2], where accelerometer non-wear time is estimated from the standard deviation and range of each accelerometer axis calculated over 30-minute periods. Each period is classified as non-wear time if the standard deviation was less than
 3.0 mg for at least two out of the three axes, or if the value range,
