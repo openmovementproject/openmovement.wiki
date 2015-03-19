@@ -13,7 +13,7 @@ This document is intended as a guide to get to grips using the OMGUI software; l
 #Downloading and Installing
 The OMGUI software is available from the open source GitHub repository:
 
-    [![Download OM GUI](https://raw.githubusercontent.com/digitalinteraction/openmovement/master/Docs/omgui/img/download-button.png)](https://github.com/digitalinteraction/openmovement/releases/download/AX3-OmGui-v28/AX3-GUI-28.zip) (Windows, zipped executable installer)
+> [![Download OM GUI](https://raw.githubusercontent.com/digitalinteraction/openmovement/master/Docs/omgui/img/download-button.png)](https://github.com/digitalinteraction/openmovement/releases/download/AX3-OmGui-v28/AX3-GUI-28.zip) (Windows, zipped executable installer)
 
 <!--
    * [Release page for AX3 OM GUI V28](https://github.com/digitalinteraction/openmovement/releases/tag/AX3-OmGui-v28)
