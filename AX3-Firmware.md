@@ -1,6 +1,6 @@
 # AX3 Firmware
 
-It is recommended to use the Open Movement GUI tool, as this will automatically update the firmware on devices if needed.
+If you are using the Open Movement GUI tool, you will not need the firmware directly -- it this will automatically update the firmware on devices if needed.
 
 Advanced users can directly update the firmware if needed:
 
