@@ -1,15 +1,5 @@
-# AX3 GUI Setup/Download Tool
+![OMGUI Software](https://raw.githubusercontent.com/digitalinteraction/openmovement/master/Docs/omgui/img/omgui_window.jpg "OMGUI Software")
 
-###[DOWNLOAD AX3 OM GUI V28 for Windows](https://github.com/digitalinteraction/openmovement/releases/download/AX3-OmGui-v28/AX3-GUI-28.zip)
-
-<!--
-   * [Release page for AX3 OM GUI V28](https://github.com/digitalinteraction/openmovement/releases/tag/AX3-OmGui-v28)
-   * [(Repos link) AX3 GUI](https://github.com/digitalinteraction/openmovement/releases/download/AX3-OmGui-v28/AX3-GUI-28.zip)
--->
-
-![OMGUI Software](./img/omgui_window.jpg "OMGUI Software")
-
-#Introduction
 The OMGUI software is a lightweight application designed to provide the following functionality:
 
 + Setup and configure AX3 sensors for recording
@@ -19,8 +9,18 @@ The OMGUI software is a lightweight application designed to provide the followin
 
 This document is intended as a guide to get to grips using the OMGUI software; learn about its features; and serve as a technical reference document.
 
+---------------------------------------------------
+# Download OMGUI
+
+Download OMGUI for AX3 devices:
+   * [OM GUI V28 for Windows](https://github.com/digitalinteraction/openmovement/releases/download/AX3-OmGui-v28/AX3-GUI-28.zip)
+<!--
+   * [Release page for AX3 OM GUI V28](https://github.com/digitalinteraction/openmovement/releases/tag/AX3-OmGui-v28)
+   * [(Repos link) AX3 GUI](https://github.com/digitalinteraction/openmovement/releases/download/AX3-OmGui-v28/AX3-GUI-28.zip)
+-->
 
 ---------------------------------------------------
+
 #Quick Start
 This section explains how to configure you device with the default settings and start collecting data. The default settings for configuration are:
 
@@ -30,23 +30,23 @@ This section explains how to configure you device with the default settings and 
 
 This section then proceeds to cover downloading data and exporting to a CSV with timestamps formatted in Excel format. For more in depth instructions and explanations, please read the relevant sections of this manual.
 
->**NOTE**: This section assumes the latest relelease of OMGUI software is installed correctly.
+>**NOTE**: This section assumes the latest release of OMGUI software is installed correctly.
 
 ##Configure device
 
 Connect the device and ensure it appears in the __Device Browser Pane__.
 
-![connect sensor to computer](./img/puck_to_computer.jpg "connect sensor to computer")
+![connect sensor to computer](https://raw.githubusercontent.com/digitalinteraction/openmovement/master/Docs/omgui/img/puck_to_computer.jpg "connect sensor to computer")
 
-![device appears in __Device Browser Pane__](./img/device_connected.jpg "device appears in Device Browser Pane")
+![device appears in __Device Browser Pane__](https://raw.githubusercontent.com/digitalinteraction/openmovement/master/Docs/omgui/img/device_connected.jpg "device appears in Device Browser Pane")
 
 ##Clear any existing data
 To remove any existing data that may be stored on the device, ensure the device is highlighted in the __Device Browser Pane__ and left click the __Clear__ button in the __Device Toolbar__.
 
 ##Configure the sensor to record
-The sensor may be set to record in a variety of ways (covered later in this manual). For default operation, ensure the __Recording Dialogue Pane__ is configured as shown. 
+The sensor may be set to record in a variety of ways (covered later in this manual). For default operation, ensure the __Recording Window__ is configured as shown. 
 
-![the __Recording Dialoge__ box](./img/recording_dialogue.jpg "default setting in the Recording Dialoge box")
+![the __Recording Window__](https://raw.githubusercontent.com/digitalinteraction/openmovement/master/Docs/omgui/img/recording_dialogue.jpg "default setting in the Recording Window")
 
 >**NOTE**: The warning window is there to highlight any potential problems that the current settings may have on the recording.
 
@@ -55,7 +55,7 @@ The sensor may be set to record in a variety of ways (covered later in this manu
 ##Collecting Data
 Once configured, click the __OK__ button to set the configuration. At this stage the device browser pane will show that the device is set to “Always” record. The device can now be disconnected and it will start recording immediately.
 
-![sensor set to allways record](./img/always_recording.jpg "sensor set to allways record")
+![sensor set to allways record](https://raw.githubusercontent.com/digitalinteraction/openmovement/master/Docs/omgui/img/always_recording.jpg "sensor set to always record")
 
 ##Downloading the data
 After the recording period the next step is to download the data from the device. To accomplish this, plug the device in to the USB port of the computer and wait for it to appear in the __Device Browser Pane__. Next click the Download button in the __Device Toolbar__. The file then start to download to your working folder. Once downloaded the file will appear in the __Local Files Pane__. 
@@ -63,16 +63,16 @@ After the recording period the next step is to download the data from the device
 The data file is stored in an __.CWA__ binary format. This format is not compatible with Excel or other third party software. To get it in a more friendly format it must first be converted using the __Export__ function.
 
 ##Exporting to a comma separated value (.CSV) file
-In order to use the raw data with a third party software package such as Excel, it must first be converted into a suitable format. This can be done using the __Export Dialogue__. To instigate this, select the file in the __Files Tab__ within the Local Files Pane and click __Export__ button.
+In order to use the raw data with a third party software package such as Excel, it must first be converted into a suitable format. This can be done using the __Export Window__. To instigate this, select the file in the __Files Tab__ within the Local Files Pane and click __Export__ button.
 
-The following dialogue will appear. Configure the dialogue as shown below and click the OK button to generate the file.
+The following window will appear. Set the configuration as shown below and click the OK button to generate the file.
 
-![default settings in CSV Export Dialogue](./img/export_dialogue.jpg "default settings in CSV Export Dialogue")
+![default settings in CSV Export Window](https://raw.githubusercontent.com/digitalinteraction/openmovement/master/Docs/omgui/img/export_dialogue.jpg "default settings in CSV Export Window")
 
 ##Using Exported data
 Files generated in using the __Export__ function will appear in the __Working Folder__. To open the __Working Folder__, click the button shown below as the side of the __Local Files Pane__.
 
-![open working folder button](./img/open_working_folder.jpg "open working folder button
+![open working folder button](https://raw.githubusercontent.com/digitalinteraction/openmovement/master/Docs/omgui/img/open_working_folder.jpg "open working folder button
 ")
 
 It is important to note that files exported to CSV format may become very large. Typically Excel can only handle a few hours or data before it struggles. For multi-day recordings, the user should consider working directly with the binary files if developing algorithms, or if the user is happy with one of the existing inbuilt algorithms in the software, using summary measures. These will be covered later in this document.
@@ -104,7 +104,7 @@ To install the software, just click the installer package.
 
 ##Interface orientation
 
-![OMGUI interface orientation](./img/interface_orientation.jpg "OMGUI interface orientation")
+![OMGUI interface orientation](https://raw.githubusercontent.com/digitalinteraction/openmovement/master/Docs/omgui/img/interface_orientation.jpg "OMGUI interface orientation")
 
 1. __Device Toolbar__
 2. __Device Browser Pane__
@@ -147,10 +147,10 @@ With a device in the __Device Browser Pane__ selected, the buttons on the __Devi
 
 + **Identify.** This button will flash the LED on any selected device. It is designed to assist device identification when multiple devices are connected at once.
 
-+ **Record.** This button is used to configure the device to record. The button brings up the __Recording Dialogue__ window:
++ **Record.** This button is used to configure the device to record. The button brings up the __Recording Window__:
 
 
-![Recording Dialogue](./img/numbered_recording_dialogue.jpg "default settings in CSV Export Dialogue")
+![Recording Window](https://raw.githubusercontent.com/digitalinteraction/openmovement/master/Docs/omgui/img/numbered_recording_dialogue.jpg "default settings in CSV Export Window")
 
 1. **Recording Session ID.** This field provides utility to mark the recording with a unique ID. This is useful in studies where patient data needs to be anonymised as the ID can be linked to a patient record.
 
@@ -193,9 +193,9 @@ Downloaded data will appear in the __Data Files Browser Pane__. This section of 
 ###Export Function
 Captured recordings are stored in a binary format that is not always directly compatible with external program environments. For this reason a built-in export facility is provided to enable captured recordings to be transcribed into various formats. 
 
-###Export Resampled WAV 
+###Export Re-sampled WAV 
 This option can be used to transcribe the binary format file into an audio WAVE file (WAV). In this format the data streams are interpolated over the recording duration. This is done via a bi-cubic spline algorithm. 
-The WAV converter resamples the binary data file produced on-board the
+The WAV converter re-samples the binary data file produced on-board the
 accelerometer to produces a 4-channel. 16-bit standard WAVE file.  The
 first three channels correspond to the X-, Y- and Z-axes from the
 accelerometer (and a normalized -1 to 1 value must be scaled by the
@@ -206,22 +206,22 @@ battery measurements (encoded into the 16-bit values).
 
 In WAV format, one channel is reserved for each stream of data (with each sensor axis being a separate stream).
 
-###Export Resampled CSV
+###Export Re-sampled CSV
 This operation can be used to convert a binary file into a CSV file format with a fixed sample period; useful in some analysis that cant handle variable sample rates. A bi-cubic interpolation is used to determine timestamps.
 
->**NOTE**: CSV and WAV files are considerabley larger than binary counterparts and thus consideration to memory requirements must be given when using them.
+>**NOTE**: CSV and WAV files are considerably larger than binary counterparts and thus consideration to memory requirements must be given when using them.
 
 ###Export Raw CSV
-The __Export Raw__ option has a separate dialogue where a chosen destination can be selected and variety of export options can be selected:
+The __Export Raw__ option has a separate window where a chosen destination can be selected and variety of export options can be selected:
 
-![settings in CSV Export Dialogue](./img/numbered_export_dialogue.jpg "settings in CSV Export Dialogue")
+![settings in CSV Export Window](https://raw.githubusercontent.com/digitalinteraction/openmovement/master/Docs/omgui/img/numbered_export_dialogue.jpg "settings in CSV Export Window")
 
-The following options are available on the __Export Raw Dialogue__
+The following options are available on the __Export Raw Window__
 1. **Output File Path**. This is the location where the output file will be placed. The user must have write privileges to this location.
 
 2. **Accelerometer Units**. The exporter provides utility to provide either the accelerometer readings as raw ADC values or in units of ‘g’ (1g = 9.81 m/s2).
 
-3. **Sub Sample**. Using the __Selector Tool__ in the __Data Preview Window__, a specified data slice can be passed to the export dialogue. The start and end of this slice can be verified in this section of the dialogue.
+3. **Sub Sample**. Using the __Selector Tool__ in the __Data Preview Window__, a specified data slice can be passed to the export window. The start and end of this slice can be verified in this section of the window.
 
 4. **No Timestamp Information**. Column 1 ,2 and 3 of the CSV file will be X,Y,Z accelerometer axis respectively.
 
@@ -229,7 +229,7 @@ The following options are available on the __Export Raw Dialogue__
 
 6. **Formatted (Y-M-D hh:mm:ss.f)** will generate a timestamps formatted in ISO 8061 format in column 1. Column 2 ,3 and 4 will be X,Y,Z accelerometer axis respectively.
 
-7. **Seconds (relative to start)** will generate timestamps in seconds relative to the first sample in coloum 1. Column 2, 3 and 4 will be X, Y, Z accelerometer axis respectively.
+7. **Seconds (relative to start)** will generate timestamps in seconds relative to the first sample in Column 1. Column 2, 3 and 4 will be X, Y, Z accelerometer axis respectively.
 
 8. **Seconds(Unix epoch)** will generate time in Unix format (POSIX time); seconds since epoch of 1st January 1970. Column 2, 3 and 4 will be X, Y, Z accelerometer axis respectively.
 
@@ -245,7 +245,7 @@ The __Analysis Toolbar__ provides the user fast provision to work with a selecti
 ##Standard Vector Magnitude (SVM)
 The Standard Vector Magnitude (SVM) has been shown to be a useful measure for working with when axis specific information is not required. The SVM can be calculated in conjunction with or without a bandpass filter. Options for using the SVM calculation are now explained:
 
-![SVM calculator dialogue](./img/numbered_svm_dialogue.jpg "SVM calculator dialogue")
+![SVM calculator window](https://raw.githubusercontent.com/digitalinteraction/openmovement/master/Docs/omgui/img/numbered_svm_dialogue.jpg "SVM calculator window")
 
 1. **Epoch.** This is the length of time each SVM integration is made over. Default is 60 seconds. If an epoch size is selected that is greater than the recording length, the resulting file generated will have no entries in it.
 
@@ -287,15 +287,15 @@ When using the accelerometers to measure physical activity, time spent in specif
 
 To provide utility of converting accelerometry data into METS for specific population groups and for specific mounting sites of the sensor, the following interface is provided.
 
-![cutpoints calculator dialogue](./img/cutpoints_dialogue.jpg "cutpoints calculator dialogue")
+![cut-points calculator window](https://raw.githubusercontent.com/digitalinteraction/openmovement/master/Docs/omgui/img/cutpoints_dialogue.jpg "cut-points calculator window")
 
-This algorithm is based on that proposed in [1], which takes an abs(SVM-1) values at 80Hz summed over 60 seconds.  Our implementation compares the mean SVM over 60 seconds against 'cut points' which divide the results into time spent in activity levels: sendentary (< 1.5 METS), light (>= 1.5 METS, < 4
+This algorithm is based on that proposed in [1], which takes an abs(SVM-1) values at 80Hz summed over 60 seconds.  Our implementation compares the mean SVM over 60 seconds against 'cut points' which divide the results into time spent in activity levels: sedentary (< 1.5 METS), light (>= 1.5 METS, < 4
 METS), moderate (>= 4 METS, < 7 METS), and vigorous (>=7 METS). The results are summed over user-defined multiples of the 1-minute epoch.
 
 ##Wear Time Validation (WTV)
-The wear time validation (WTV) algorithm is designed to give a high level view if the device has been worn or not. It is unspecific to mounting site and based on the accelerometer readings. A screenshot of the interface is give below.
+The wear time validation (WTV) algorithm is designed to give a high level view if the device has been worn or not. It is unspecific to mounting site and based on the accelerometer readings. A screen-shot of the interface is give below.
 
-![WTV calculator dialogue](./img/wtv_dialogue.jpg "WTV calculator dialogue")
+![WTV calculator window](https://raw.githubusercontent.com/digitalinteraction/openmovement/master/Docs/omgui/img/wtv_dialogue.jpg "WTV calculator window")
 
 The algorithm is based on the method proposed in [2], where accelerometer non-wear time is estimated from the standard deviation and range of each accelerometer axis calculated over 30-minute periods. Each period is classified as non-wear time if the standard deviation was less than
 3.0 mg for at least two out of the three axes, or if the value range,
@@ -304,8 +304,8 @@ are summed for user-defined multiples of 30 minute intervals.
 
 The units reported in the WTV are the sum of the number of 30min windows detected within the epoch period. For example, if the epoch period is 1 hour and the sensor is worn continuously, the result will be 2. If the sensor is worn for the first 30 mins and then removed, the result will be 1. In the WTV process, windows are non-overlapping and treated as discrete chunks.
 
-##Plugins for OMGUI
-Plugins provide a way for developers to develop their own algorithms in their choice of environment and link them into the OMGUI interface. If you are interested in developing plugins or for more please consult the Open Movement source code pages at [www.openmovement.co.uk](www.openmovement.co.uk).
+##Plug-ins for OMGUI
+Plug-ins provide a way for developers to develop their own algorithms in their choice of environment and link them into the OMGUI interface. If you are interested in developing plug-ins or for more please consult the Open Movement source code pages at [www.openmovement.co.uk](www.openmovement.co.uk).
 
 [1]:http://www.ncbi.nlm.nih.gov/pubmed/21088628
 [2]:http://journals.plos.org/plosone/article?id=10.1371/journal.pone.0022922
