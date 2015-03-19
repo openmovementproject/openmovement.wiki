@@ -1,5 +1,5 @@
 # AX9: Bluetooth Compatible 9-axis IMU#
-![AX9](http://www.axivity.com/om_github_assets/AX9_no_logo_small.png)
+![AX9](https://raw.githubusercontent.com/digitalinteraction/openmovement/master/Docs/images/AX9_no_logo_small.png)
 
 ***
 
