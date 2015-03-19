@@ -1,5 +1,5 @@
 # WAX3: A streaming 3-axis accelerometer#
-![WAX9](http://www.axivity.com/om_github_assets/WAX3_no_logo_small.png)
+![WAX9](https://raw.githubusercontent.com/digitalinteraction/openmovement/master/Docs/images/WAX3_no_logo_small.png)
 
 ***
 
