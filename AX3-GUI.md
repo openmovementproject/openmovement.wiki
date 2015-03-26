@@ -29,11 +29,10 @@ The software has an inbuilt facility to update itself for major releases as well
 
 The OMGUI software uses `My Documents` as a default working folder location, you can choose any folder to work from.  If you need to share files with other users, consider using a shared or network drive location as the Working Folder.
 
-
-
 ---------------------------------------------------
 
 #Quick Start
+
 This section explains how to configure you device with the default settings and start collecting data. The default settings for configuration are:
 
 + 100Hz logging
