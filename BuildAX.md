@@ -23,11 +23,6 @@ The devices can be rapidly deployed to enable low cost built environment monitor
 
 ***
 
-### Off The Shelf
-If you are interested in just using the BuildAX system, or seek support under commercial terms, our approved distributor is **[Axivity](www.axivity.com)**. Axivity is able to provide sensors from stock and can help with system installation, integration and bespoke customisation of Open Movement.
-
-***
-
 ### Selected Publications
 Clarke, J., et al. _Pervasive Sensing as a Mechanism for the Effective Control of CHP Plant in Commercial Buildings._ Building Simulation and Optimisation 2014, At UCL, London.
 
