@@ -1,8 +1,8 @@
 ![OMGUI Software](https://raw.githubusercontent.com/digitalinteraction/openmovement/master/Docs/omgui/img/omgui_window.jpg "OMGUI Software")
 
-The AX3 OMGUI Configuration and Analysis Tool is a lightweight application designed to provide the following functionality:
+The [AX3] OMGUI Configuration and Analysis Tool is a lightweight application designed to provide the following functionality:
 
-+ Setup and configure AX3 sensors for recording
++ Setup and configure [AX3] sensors for recording
 + Download and visualize recorded data from AX3 devices
 + Provide an easy to use interface to convert binary AX3 recordings 
 + Provide access to validated analysis algorithms on recorded AX3 data
