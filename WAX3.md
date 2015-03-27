@@ -1,4 +1,4 @@
-# WAX3: A streaming 3-axis accelerometer#
+# WAX3: 3-axis streaming accelerometer#
 ![WAX9](https://raw.githubusercontent.com/digitalinteraction/openmovement/master/Docs/images/WAX3_no_logo_small.png)
 
 ***
