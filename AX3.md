@@ -73,7 +73,7 @@ DogsLife utilised an AX3 device mounted on a regular dog collar. From the data, 
 ***
 
 ### Off The Shelf
-If you are interested in just using this sensor, or seek support under commercial terms, our approved distributor is **[Axivity](www.axivity.com)**. Axivity is able to provide sensors from stock and can help with system integration and customisation of Open Movement.
+If you are interested in just using this sensor, or seek support under commercial terms, use one of the Open Movement distributors.
 
 ***
 
