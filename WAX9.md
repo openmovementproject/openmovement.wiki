@@ -3,7 +3,6 @@
 
 ***
 
-### Abstract
 The WAX9 is Bluetooth compatible multi-sensory platform. It boasts a 3-axis accelerometer, gyro and magnetometer as well as a temperature and barometric pressure sensor. The WAX9 was developed with a wide range of applications in mind ranging from digital interaction to biomechanics research.
 
 The WAX9 sensor is based on an ultra-low power 16bit architecture using a PIC micro-controller. The firmware supports a serial based API (accessible over Bluetooth or USB) and transmitted data can be formatted in a variety of ASCII or binary encoded formats. The WAX9 API also supports sensitivity and sample rate configuration of each sensor stream leading to a fully application specific solution.
@@ -30,8 +29,8 @@ Manual text entry is becomes problematic when keyboard become small; classically
 
 ***
 
-### Off The Shelf
-If you are interested in just using this sensor, or seek support under commercial terms, our approved distributor is **[Axivity](www.axivity.com)**. Axivity is able to provide sensors from stock and can help with system integration and customisation of Open Movement.
+### Availability
+The WAX9 device is available from Open Movement open source [distributors] (Distributors).
 
 ***
 
