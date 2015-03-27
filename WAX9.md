@@ -1,4 +1,4 @@
-# WAX9: A streaming 9-axis IMU#
+# WAX9: 9-axis streaming IMU#
 ![WAX9](https://raw.githubusercontent.com/digitalinteraction/openmovement/master/Docs/images/WAX9_no_logo_small.png)
 
 ***
