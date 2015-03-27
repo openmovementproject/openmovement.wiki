@@ -1,4 +1,4 @@
-# AX9: Bluetooth Compatible 9-axis IMU#
+# AX9: bluetooth compatible 9-axis IMU#
 ![AX9](https://raw.githubusercontent.com/digitalinteraction/openmovement/master/Docs/images/AX9_no_logo.png)
 
 ***
