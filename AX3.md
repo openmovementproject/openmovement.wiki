@@ -1,4 +1,4 @@
-# AX3: A 3-axis logging accelerometer #
+# AX3: 3-axis logging accelerometer #
 ![AX3](https://raw.githubusercontent.com/digitalinteraction/openmovement/master/Docs/images/AX3_no_logo_small.png)
 
 ***
