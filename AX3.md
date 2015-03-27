@@ -68,8 +68,8 @@ DogsLife utilised an AX3 device mounted on a regular dog collar. From the data, 
 
 ***
 
-### Off The Shelf
-If you are interested in just using this sensor, or seek support under commercial terms, use one of the Open Movement distributors.
+### Availability
+AX3 open source device are available from Open Movement [**Distributors**](Distributors).
 
 ***
 
