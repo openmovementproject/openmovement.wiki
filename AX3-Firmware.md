@@ -1,6 +1,6 @@
 # AX3 Firmware
 
-If you are using the [Open Movement GUI tool](AX3-GUI), you will not need the firmware directly -- it this will automatically update the firmware on devices if needed.
+If you are using the [Open Movement GUI tool](AX3-GUI), you will not need the firmware directly -- it will automatically prompt you to update the firmware on devices if needed.
 
 Advanced users can directly update the firmware if needed:
 
