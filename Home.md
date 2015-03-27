@@ -8,7 +8,7 @@ All artefacts in this project including code, designs, software and analysis scr
 
 Quick Wiki Links
 ============
-* [**Distributors**](Distributors) Open Movement open source devices are readily available, including the [AX3](https://github.com/digitalinteraction/openmovement/wiki/AX3) and [WAX9](https://github.com/digitalinteraction/openmovement/wiki/WAX9).
+* Open Movement open source devices, including the [AX3](https://github.com/digitalinteraction/openmovement/wiki/AX3) and [WAX9](https://github.com/digitalinteraction/openmovement/wiki/WAX9), are available from Open Movement [**Distributors**](Distributors).
 * [**AX3 Physical Activity Monitor**](http://github.com/digitalinteraction/openmovement/wiki/AX3) and the [**OMGUI Configuration and Analysis Tool**](https://github.com/digitalinteraction/openmovement/wiki/AX3-GUI)
 * [**AX9**](#) - A logging IMU with Bluetooth capability (accelerometer, gyro and magnetometer)
 * [**WAX3**](https://github.com/digitalinteraction/openmovement/wiki/WAX3) - A 802.15.4 based wireless streaming accelerometer
