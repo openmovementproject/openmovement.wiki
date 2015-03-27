@@ -14,7 +14,7 @@ Quick Wiki Links
 * [**WAX9**](https://github.com/digitalinteraction/openmovement/wiki/WAX9) - A Bluetooth compatible wireless streaming IMU (accelerometer, gyro, magnetometer)
 * [**WeighAX**](https://github.com/digitalinteraction/openmovement/wiki/WeighAX) - Wireless bathroom scales
 * [**BuildAX**](https://github.com/digitalinteraction/openmovement/wiki/BuildAX) - An environmental monitoring infrastructure
-* Open Movement open source devices, including the [AX3](https://github.com/digitalinteraction/openmovement/wiki/AX3), [WAX9](https://github.com/digitalinteraction/openmovement/wiki/WAX9) and BuildAX (https://github.com/digitalinteraction/openmovement/wiki/BuildAX), are available from Open Movement [**Distributors**](Distributors).
+* Open Movement open source devices, including the [AX3](https://github.com/digitalinteraction/openmovement/wiki/AX3), [WAX9](https://github.com/digitalinteraction/openmovement/wiki/WAX9) and [BuildAX] (https://github.com/digitalinteraction/openmovement/wiki/BuildAX), are available from Open Movement [**Distributors**](Distributors).
 
 <!-- * [**AXi**](https://github.com/digitalinteraction/openmovement/wiki/AXi) - A programmable logging IMU with haptic capability -->
 
