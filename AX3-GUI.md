@@ -258,7 +258,7 @@ either:
     sum(abs(sqrt(x^2 + y^2 + z^2) - 1))
     sum(max(0, sqrt(x^2 + y^2 + z^2) - 1))
 
-For more details on the SVM algorithm please see [1].
+For more details on the SVM algorithm and the selection of apporpriate cut-points see [1].
 
 
 ##Cut-points
