@@ -18,8 +18,10 @@ The AX3 sensor is based on a 16bit architecture using a PIC microcontroller. The
 * [Device API (Website)](http://openmovement.googlecode.com/svn/docs/omapi/html/index.html)
 * [Physical Activity Analysis (Matlab Code)](https://github.com/digitalinteraction/openmovement/tree/master/Software/Analysis/Matlab)
 
-***
+### Availability
+AX3 open source device are available from Open Movement [**Distributors**](Distributors).
 
+***
 ### Case Studies
 ### UK Biobank
 The UK Biobank is a major national health resource funded by the Medical Research Council, Welcome Trust, Scottish Government and Northwest Regional Development Agency. The organisation has the aim of improving the prevention, diagnosis and treatment of major life threatening diseases including cancer, heart disease, strokes, diabetes, arthritis, eye-disorders, depression and forms of dementia. The UK Biobank has a 500,000 strong cohort aged between 40-69 in 2006-2010. The cohort was recruited from all over the UK and from no particular socio-economic background. From this cohort, the UK Biobank has collected biological samples including blood, saliva and urine. They are also actively tracking participants’ health over the study period.
@@ -65,11 +67,6 @@ DogsLife utilised an AX3 device mounted on a regular dog collar. From the data, 
 
 **Paper**
 * [Ladha, C., et al. Dog's Life: Wearable Activity Recognition for Dogs. 2013 ACM Conference on Ubiquitous Computing.](https://di.ncl.ac.uk/publications/Ladha-et-al.-2013-Dogs-Life-Wearable-Activity-Recognition-for-Dogs.pdf)
-
-***
-
-### Availability
-AX3 open source device are available from Open Movement [**Distributors**](Distributors).
 
 ***
 
