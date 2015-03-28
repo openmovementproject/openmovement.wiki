@@ -230,8 +230,8 @@ The following options are available on the __Export Raw Window__
 ##Analysis Toolbar
 The __Analysis Toolbar__ provides the user fast provision to work with a selection of validated algorithms within the OMGUI environment. 
 
-##Standard Vector Magnitude (SVM)
-The Standard Vector Magnitude (SVM) has been shown to be a useful measure for working with when axis specific information is not required. The SVM can be calculated in conjunction with, or without, a bandpass filter. Options for using the SVM calculation are now explained:
+##Signal Vector Magnitude (SVM)
+The signal vector magnitude (SVM) has been shown to be a useful measure for working with when axis specific information is not required. The SVM can be calculated in conjunction with, or without, a bandpass filter. Options for using the SVM calculation are now explained:
 
 ![SVM calculator window](https://raw.githubusercontent.com/digitalinteraction/openmovement/master/Docs/omgui/img/numbered_svm_dialogue.jpg "SVM calculator window")
 
@@ -241,9 +241,9 @@ The Standard Vector Magnitude (SVM) has been shown to be a useful measure for wo
 
 The output of the SVM tool is a CSV file stored in the working folder.
 
-In detail: Scalar Vector Magnitude takes the accelerometer vector length
+In detail: the signal vector magnitude takes the accelerometer vector length
 from the euclidean distance of the three accelerometer axes, and
-subtracts the 1 g expected from gravity while stationary:
+subtracts the 1g expected from gravity while stationary:
 
     SVM-1 = sqrt(x^2 + y^2 + z^2) - 1
 
