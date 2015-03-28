@@ -19,7 +19,7 @@ The AX3 sensor is based on a 16bit architecture using a PIC microcontroller. The
 * [Physical Activity Analysis (Matlab Code)](https://github.com/digitalinteraction/openmovement/tree/master/Software/Analysis/Matlab)
 
 ### Availability
-AX3 open source device are available from Open Movement [**Distributors**](Distributors).
+AX3 open source devices are available from Open Movement [**Distributors**](Distributors).
 
 ***
 ### Case Studies
