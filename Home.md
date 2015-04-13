@@ -1,4 +1,4 @@
-![om logo](http://www.axivity.com/om_github_assets/OM_logo_small.png)
+![om logo](https://raw.githubusercontent.com/digitalinteraction/openmovement/master/Docs/images/OM_logo_small.png)
 
 ***
 
