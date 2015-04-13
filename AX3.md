@@ -1,5 +1,8 @@
 # AX3: 3-axis logging accelerometer #
-![AX3](https://raw.githubusercontent.com/digitalinteraction/openmovement/master/Docs/images/AX3_no_logo_small.png)
+
+![AX3 in puck with band](https://raw.githubusercontent.com/digitalinteraction/openmovement/master/Docs/images/AX3_band.jpg)
+
+<!-- ![AX3](https://raw.githubusercontent.com/digitalinteraction/openmovement/master/Docs/images/AX3_no_logo_small.png) -->
 
 ***
 
