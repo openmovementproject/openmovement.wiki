@@ -11,8 +11,8 @@ The WAX9 sensor is based on an ultra-low power 16bit architecture using a PIC mi
 * Coming soon
 
 ### Resources
-* [Demo Software (Windows)](http://openmovement.googlecode.com/svn/downloads/WAX9/WAX9-Utils-Win.zip)
-* [Developer Guide (PDF)](https://openmovement.googlecode.com/svn/downloads/WAX9/WAX9DeveloperGuide.pdf)
+* [Demo Software (Windows)](https://github.com/digitalinteraction/openmovement/blob/master/Downloads/WAX9/WAX9-Utils-Win.zip?raw=true)
+* [Developer Guide (PDF)](https://github.com/digitalinteraction/openmovement/raw/master/Downloads/WAX9/WAX9DeveloperGuide.pdf)
 * [Android App (Play Store)](https://play.google.com/store/apps/details?id=com.rt.WAXBlue)
 * [iPhone App(Code)](https://github.com/digitalinteraction/openmovement/tree/master/Software/Analysis/Matlab)
 
