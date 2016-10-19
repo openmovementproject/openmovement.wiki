@@ -23,7 +23,7 @@ The AX3 sensor is based on a 16bit architecture using a PIC microcontroller. The
 
 ### Resources
 * [Configuration Manager (OM GUI)](https://github.com/digitalinteraction/openmovement/wiki/AX3-GUI)
-* [Device API (Website)](http://openmovement.googlecode.com/svn/docs/omapi/html/index.html)
+* [Device API (Website)](http://digitalinteraction.github.io/openmovement/Docs/omapi/html/)
 * [Physical Activity Analysis (Matlab Code)](https://github.com/digitalinteraction/openmovement/tree/master/Software/Analysis/Matlab)
 
 ### Availability
