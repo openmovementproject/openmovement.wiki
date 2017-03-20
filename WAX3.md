@@ -1,4 +1,5 @@
-# WAX3: 3-axis streaming accelerometer#
+# WAX3: 3-axis streaming accelerometer
+
 ![WAX9](https://raw.githubusercontent.com/digitalinteraction/openmovement/master/Docs/images/WAX3_no_logo_small.png)
 
 ***
@@ -13,12 +14,14 @@ While the WAX3 Tx and Rx hardware is the same, the firmware is different. The Tx
 * [Changing WAX3 settings over serial port](https://www.youtube.com/watch?v=5wsR7MQ_Z48)
 
 ### Resources
+
 * [Developer Guide (PDF)](https://github.com/digitalinteraction/openmovement/blob/master/Software/WAX3/WAX%20Developer%20Guide.pdf)
 * [WAX3 Binary Software (Windows)](http://openmovement.googlecode.com/svn/downloads/WAX3/WAX3-Utils-Win-2.zip)
 
 ***
 
 ### Selected Publications
+
 Jonathan Hook, Sanne Verbaan, Abigail Durrant, Patrick Olivier, Peter Wright. _A Study of the Challenges Related to DIY Assistive Technology in the Context of Children with Disabilities_. Proceedings of DIS 2014p. 597-606
 
 Paul Seedhouse, Anne Preston, Patrick Olivier, Philip Heslop, Thomas Ploetz, Madeline Balaam. _The French Digital Kitchen: implementing task-based language teaching beyond the classroom_. International Journal of Computer-Assisted Language Learning and Teaching3(1)p. 50-72
