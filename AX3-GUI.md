@@ -10,7 +10,9 @@ The [[AX3]] OMGUI Configuration and Analysis Tool is a lightweight application d
 This document is intended as a guide to get to grips using the OMGUI software, learn about its features, and serve as a technical reference document.
 
 ---------------------------------------------------
-#Downloading and Installing
+
+# Downloading and Installing
+
 The OMGUI software is available from the open source GitHub repository:
 
 > [![Download OM GUI](https://raw.githubusercontent.com/digitalinteraction/openmovement/master/Docs/omgui/img/download-button.png)](https://github.com/digitalinteraction/openmovement/blob/master/Downloads/AX3/AX3-GUI-30.zip?raw=true) (Windows, zipped executable installer)
