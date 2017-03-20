@@ -1,8 +1,8 @@
 ![OMGUI Software](https://raw.githubusercontent.com/digitalinteraction/openmovement/master/Docs/omgui/img/omgui_window.jpg "OMGUI Software")
 
-The [AX3] OMGUI Configuration and Analysis Tool is a lightweight application designed to provide the following functionality:
+The [[AX3]] OMGUI Configuration and Analysis Tool is a lightweight application designed to provide the following functionality:
 
-+ Setup and configure [AX3] sensors for recording
++ Setup and configure [[AX3]] sensors for recording
 + Download and visualize recorded data from AX3 devices
 + Provide an easy to use interface to convert binary AX3 recordings 
 + Provide access to validated analysis algorithms on recorded AX3 data
@@ -32,7 +32,8 @@ The OMGUI software uses `My Documents` as a default working folder location, you
 
 ---------------------------------------------------
 
-#Quick Start
+
+# Quick Start
 
 This section explains how to configure you device with the default settings and start collecting data. The default settings for configuration are:
 
@@ -43,7 +44,7 @@ This section explains how to configure you device with the default settings and 
 This section then proceeds to cover downloading data and exporting to a CSV file with timestamps. For more in-depth instructions and explanations, please read the relevant sections of this manual.
 
 
-##Configure device
+## Configure device
 
 Connect the device and ensure it appears in the __Device Browser Pane__.
 
@@ -51,34 +52,44 @@ Connect the device and ensure it appears in the __Device Browser Pane__.
 
 ![device appears in __Device Browser Pane__](https://raw.githubusercontent.com/digitalinteraction/openmovement/master/Docs/omgui/img/device_connected.jpg "device appears in Device Browser Pane")
 
-##Clear any existing data
+
+## Clear any existing data
+
 To remove any existing data that may be stored on the device, ensure the device is highlighted in the __Device Browser Pane__ and left click the __Clear__ button in the __Device Toolbar__.
 
-##Configure the sensor to record
+
+## Configure the sensor to record
+
 The sensor may be set to record in a variety of ways (covered later in this manual). For default operation, the __Recording Window__ is configured as shown. 
 
 ![the __Recording Window__](https://raw.githubusercontent.com/digitalinteraction/openmovement/master/Docs/omgui/img/recording_dialogue.jpg "default setting in the Recording Window")
 
 
-##Collecting Data
+## Collecting Data
+
 Once configured, click the __OK__ button to set the configuration. If you keep the default settings, at this stage the device browser pane will show that the device is set to "Always" record. The device can now be disconnected and it will start recording immediately.
 
 ![sensor set to always record](https://raw.githubusercontent.com/digitalinteraction/openmovement/master/Docs/omgui/img/always_recording.jpg "sensor set to always record")
 
 
-##Downloading the data
+## Downloading the data
+
 After the recording period the next step is to download the data from the device. To accomplish this, plug the device in to the USB port of the computer and wait for it to appear in the __Device Browser Pane__. If the device is still configured to record on disconnect, you will first have to click the __Stop__ button. Next, click the Download button in the __Device Toolbar__. The file then start to download to your working folder. Once downloaded the file will appear in the __Local Files Pane__. 
 
 The data file is stored in an __.CWA__ binary format. This format is not compatible with Excel or other third party software. To get it in a more friendly format it must first be converted using the __Export__ function.
 
-##Exporting to a comma separated value (.CSV) file
+
+## Exporting to a comma separated value (.CSV) file
+
 In order to use the raw data with a third-party software package, such as Excel, it must first be converted into a suitable format. This can be done using the __Export Window__. To instigate this, select the file in the __Files Tab__ within the Local Files Pane and click __Export__ button.
 
 The following window will appear. Set the configuration as shown below and click the OK button to generate the file.
 
 ![default settings in CSV Export Window](https://raw.githubusercontent.com/digitalinteraction/openmovement/master/Docs/omgui/img/export_dialogue.jpg "default settings in CSV Export Window")
 
-##Using Exported data
+
+## Using Exported data
+
 Files generated in using the __Export__ function will appear in the __Working Folder__. To open the __Working Folder__, click the button shown below at the side of the __Local Files Pane__.
 
 ![open working folder button](https://raw.githubusercontent.com/digitalinteraction/openmovement/master/Docs/omgui/img/open_working_folder.jpg "open working folder button")
@@ -87,9 +98,9 @@ It is important to note that files exported to CSV format can become very large.
 
 ---------------------------------------------------
 
-#Software Features
+# Software Features
 
-##Interface orientation
+## Interface orientation
 
 ![OMGUI interface orientation](https://raw.githubusercontent.com/digitalinteraction/openmovement/master/Docs/omgui/img/interface_orientation.jpg "OMGUI interface orientation")
 
@@ -118,7 +129,8 @@ The OMGUI software was programmed with the following functions in mind:
 The above topics will now be discussed in detail.
 
 
-##Configuring sensors for recording
+## Configuring sensors for recording
+
 The OMGUI software displays all connected devices and their states in the __Device Browser Pane__. This information can be used for checking a devices current configuration as well as making sure the battery level is sufficient to complete the recording required. 
 
 >**NOTE**: Best practice not to issue a device with less than 85% battery level.
@@ -164,24 +176,28 @@ With a device in the __Device Browser Pane__ selected, the buttons on the __Devi
 
 12. **Notes Area.** This section is used for warnings to the user about any potential issues with the chosen configuration.
 
-##Previewing and downloading data
+## Previewing and downloading data
+
 Any connected devices will appear in the __Device Browser Pane__ marked as having data. When highlighted, data on these devices can be previewed in the __Data Preview Window__. There is a __Zoom__ tool and __Highlight__ tool in the __Selection Tools__ section. In the __Preview Filters__ section, a number of checkboxes exist to help the user visualize the data. On mousing over the data, the user is able to get a precise data preview at any given instant in the recording.
 
 Recorded data stored on the sensor can be downloaded to the __Working Folder__ by clicking the __Download__ button. Download time is approximately 6 minutes for 7 days worth of data.
 
 To open and view the contents of the __Working Folder__ or change working folders, buttons are available in the __Working Folder Options__ part of the interface.
 
-##Analysis and data manipulation
+## Analysis and data manipulation
+
 Downloaded data will appear in the __Data Files Browser Pane__. This section of the interface displays all data files currently stored in the __Working Folder__. When a file is highlighted, a preview of the data is shown in the __Data Preview Window__. The OMGUI provides several ways for working with data:
 
 + Export Function for working with data in an external analysis package
 + Integrated algorithms (via __Analysis Toolbar__) for working with data via pre-validated algorithms
 + __Plugins__ for working with data via an externally developed analysis package within the OMGUI environment
 
-###Export Function
+### Export Function
+
 Captured recordings are stored in a binary format that is not always directly compatible with external program environments. For this reason a built-in export facility is provided to enable captured recordings to be transcribed into various formats. 
 
-###Export Re-sampled WAV 
+### Export Re-sampled WAV 
+
 This option can be used to transcribe the binary format file into an audio WAVE file (WAV). In this format the data streams are interpolated over the recording duration. This is done via a bi-cubic spline algorithm. 
 The WAV converter re-samples the binary data file produced on-board the
 accelerometer to produces a 4-channel, 16-bit standard WAVE file.  The
@@ -193,13 +209,15 @@ information from the logging device, such as temperature, light and
 battery measurements -- encoded into the 16-bit values.
 
 
-###Export Re-sampled CSV
+### Export Re-sampled CSV
+
 This operation can be used to convert a binary file into a CSV file format with a fixed sample period; useful for analysis that cannot handle variable sample rates. A bi-cubic interpolation is used to determine timestamps.
 
 >**NOTE**: CSV files of samples are considerably larger than binary counterparts and thus consideration to memory requirements must be given when using them.  Binary WAV files should be preferred where it is possible to use them. 
 
 
-###Export Raw CSV
+### Export Raw CSV
+
 The __Export Raw__ function allows a destination to be chosen, and has a separate window where a variety of export options can be chosen:
 
 ![settings in CSV Export Window](https://raw.githubusercontent.com/digitalinteraction/openmovement/master/Docs/omgui/img/numbered_export_dialogue.jpg "settings in CSV Export Window")
@@ -228,10 +246,12 @@ The following options are available on the __Export Raw Window__
 
 11. **Fractional Days (Matlab)** will generate time in fractions of days since the Unix epoch (1st Jan 1970). This is the time format Matlab and R use. Column 2, 3 and 4 will be X, Y, Z accelerometer axis respectively.
 
-##Analysis Toolbar
+## Analysis Toolbar
+
 The __Analysis Toolbar__ provides the user fast provision to work with a selection of validated algorithms within the OMGUI environment. 
 
-##Signal Vector Magnitude (SVM)
+## Signal Vector Magnitude (SVM)
+
 The signal vector magnitude (SVM) has been shown to be a useful measure for working with when axis specific information is not required. The SVM can be calculated in conjunction with, or without, a bandpass filter. Options for using the SVM calculation are now explained:
 
 ![SVM calculator window](https://raw.githubusercontent.com/digitalinteraction/openmovement/master/Docs/omgui/img/numbered_svm_dialogue.jpg "SVM calculator window")
@@ -262,7 +282,8 @@ either:
 For more details on the SVM algorithm and the selection of apporpriate cut-points see [1].
 
 
-##Cut-points
+## Cut-points
+
 When using the accelerometers to measure physical activity, time spent in specific states has been demonstrated to be a useful output. The __Cut-point__ analysis reports the time user has spent in a specific intensity of physical activity where each intensity band is categorized in units of Metabolic Equivalent of Task (METS).
 
 |Activity Level | MET  Threshold |
@@ -281,7 +302,8 @@ To provide utility of converting accelerometry data into METS for specific popul
 This algorithm is based on that proposed in [2], which takes an abs(SVM-1) values at 80Hz summed over 60 seconds.  Our implementation compares the mean SVM over 60 seconds against 'cut points' which divide the results into time spent in activity levels: sedentary (< 1.5 METS), light (>= 1.5 METS, < 4
 METS), moderate (>= 4 METS, < 7 METS), and vigorous (>=7 METS). The results are summed over user-defined multiples of the 1-minute epoch.
 
-##Wear Time Validation (WTV)
+## Wear Time Validation (WTV)
+
 The wear time validation (WTV) algorithm is designed to give a high level view if the device has been worn or not. It is unspecific to mounting site and based on the accelerometer readings. A screen-shot of the interface is give below.
 
 ![WTV calculator window](https://raw.githubusercontent.com/digitalinteraction/openmovement/master/Docs/omgui/img/wtv_dialogue.jpg "WTV calculator window")
@@ -293,7 +315,8 @@ are summed for user-defined multiples of 30 minute intervals.
 
 The units reported in the WTV are the sum of the number of 30min windows detected within the epoch period. For example, if the epoch period is 1 hour and the sensor is worn continuously, the result will be 2. If the sensor is worn for the first 30 mins and then removed, the result will be 1. In the WTV process, windows are non-overlapping and treated as discrete chunks.
 
-##Plug-ins for OMGUI
+## Plug-ins for OMGUI
+
 Plug-ins provide a way for developers to develop their own algorithms in their choice of environment and link them into the OMGUI interface. If you are interested in developing plug-ins or for more please consult the Open Movement source code pages at [www.openmovement.co.uk](www.openmovement.co.uk).
 
 [1]:http://www.ncbi.nlm.nih.gov/pubmed/21088628
