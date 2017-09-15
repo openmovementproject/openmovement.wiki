@@ -13,8 +13,7 @@ The AX3 sensor is based on a 16-bit architecture using a PIC microcontroller. Th
 
 ### Configuration and processing tools
 
-* See: [AX3 GUI](AX3-GUI Configuration and Processing Software)
-
+* See: [AX3-GUI Configuration and Processing Software](https://github.com/digitalinteraction/openmovement/wiki/AX3-GUI)
 
 ### Videos
 
