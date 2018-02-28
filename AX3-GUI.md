@@ -32,7 +32,7 @@ The system requirements for the OMGUI software are a Windows PC with XP SP3 or l
 To connect with a sensor you will need to install the drivers as well as the software. These drivers come packaged with the OMGUI software and are configured to install as default during the installation process. 
 The software has an inbuilt facility to update itself for major releases as well as updating the firmware on connected devices.
 
-The OMGUI software uses `My Documents` as a default working folder location, you can choose any folder to work from.  If you need to share files with other users, consider using a shared or network drive location as the Working Folder.
+The OMGUI software uses `My Documents` as a default working folder location, you can choose any folder to work from.  If you need to share files with other users, consider using a shared or network drive location as the Working Folder.  There is also an [example data file](http://www.axivity.com/files/resources/longitudinal_data.zip) available to download (place  it in the working folder to run any analysis on it).
 
 ---------------------------------------------------
 
