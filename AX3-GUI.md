@@ -319,6 +319,18 @@ are summed for user-defined multiples of 30 minute intervals.
 
 The units reported in the WTV are the sum of the number of 30min windows detected within the epoch period. For example, if the epoch period is 1 hour and the sensor is worn continuously, the result will be 2. If the sensor is worn for the first 30 mins and then removed, the result will be 1. In the WTV process, windows are non-overlapping and treated as discrete chunks.
 
+
+## Sleep
+
+An implementation of the "Estimation of Stationary Sleep-segments" approach from:
+
+> Marko Borazio, Eugen Berlin, Nagihan Kucukyildiz, Philipp M. Scholl and Kristof Van Laerhoven:
+> "Towards a Benchmark for Wearable Sleep Analysis with Inertial Wrist-worn Sensing Units", 
+> ICHI 2014, Verona, Italy, IEEE Press, 2014.
+
+The algorithm detects periods of sleep.  For more advanced uses, you may find the [omsummary](https://github.com/digitalinteraction/openmovement/blob/master/Downloads/AX3/omsummary.md) tool useful.
+
+
 ## Plug-ins for OMGUI
 
 Plug-ins provide a way for developers to develop their own algorithms in their choice of environment and link them into the OMGUI interface. If you are interested in developing plug-ins or for more please consult the Open Movement source code pages at [www.openmovement.co.uk](www.openmovement.co.uk).
