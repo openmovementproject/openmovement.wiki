@@ -11,7 +11,7 @@ The AX3 is an open source, miniature logging accelerometer. It has onboard memor
 The AX3 sensor is based on a 16-bit architecture using a PIC microcontroller. The firmware supports a serial based API (over USB port) and logs its data to an open format file (.CWA continuous wave accelerometry). Each file supports the ability to add metadata, record device configurations as well as error detection and single bit error-correction. 
 
 
-### Configuration and processing tools
+### Getting Started
 
 * Guide: [AX3 Quick Start Guide](https://github.com/digitalinteraction/openmovement/raw/master/Docs/ax3/AX3%20Quick%20start%20guide.pdf)
 * Software: [AX3-GUI Configuration and Processing Software](https://github.com/digitalinteraction/openmovement/wiki/AX3-GUI)
