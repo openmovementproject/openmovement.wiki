@@ -4,4 +4,4 @@
 
 For advanced use, you can manually re-flash the firmware:
 
-* [AX3 Firmware](https://github.com/digitalinteraction/openmovement/releases/download/AX3-Firmware.md)
+* [AX3 Firmware](https://github.com/digitalinteraction/openmovement/blob/master/Downloads/AX3/AX3-Firmware.md)
