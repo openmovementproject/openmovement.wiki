@@ -1,4 +1,4 @@
-# AX3 3-axis logging accelerometer / AX6 6-axis logging accelerometer and gyroscope
+# AX3 3-axis logging accelerometer & AX6 6-axis logging accelerometer and gyroscope
 
 ![AX3 in puck with band](https://raw.githubusercontent.com/digitalinteraction/openmovement/master/Docs/images/AX3_band.jpg)
 
@@ -31,7 +31,7 @@ The AX sensors are based on a 16-bit architecture using a PIC microcontroller. T
 * [Configuration Manager (OM GUI)](https://github.com/digitalinteraction/openmovement/wiki/AX3-GUI)
 * [Device API (Website)](http://digitalinteraction.github.io/openmovement/omapi/html/)
 * [Physical Activity Analysis (Matlab Code)](https://github.com/digitalinteraction/openmovement/tree/master/Software/Analysis/Matlab)
-* [AX3 Infant Fabric Band](https://github.com/digitalinteraction/openmovement/tree/master/Mechanical/AX3/AX3%20Fabric%20Band)
+* [AX Infant Fabric Band](https://github.com/digitalinteraction/openmovement/tree/master/Mechanical/AX3/AX3%20Fabric%20Band)
 
 ### Availability
 
