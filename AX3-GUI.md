@@ -1,11 +1,11 @@
 ![OMGUI Software](https://raw.githubusercontent.com/digitalinteraction/openmovement/master/Docs/omgui/img/omgui_window.jpg "OMGUI Software")
 
-The [[AX3]] OMGUI Configuration and Analysis Tool is an open source, lightweight application designed to provide the following functionality:
+The (AX3/AX6)[AX3] OMGUI Configuration and Analysis Tool is an open source, lightweight application designed to provide the following functionality:
 
-+ Setup and configure [[AX3]] sensors for recording
-+ Download and visualize recorded data from AX3 devices
-+ Provide an easy to use interface to convert binary AX3 recordings 
-+ Provide access to validated analysis algorithms on recorded AX3 data
++ Setup and configure AX sensors for recording
++ Download and visualize recorded data from AX devices
++ Provide an easy to use interface to convert binary AX recordings 
++ Provide access to validated analysis algorithms on recorded AX data
 
 This document is intended as a guide to get to grips using the OMGUI software, learn about its features, and serve as a technical reference document.
 
