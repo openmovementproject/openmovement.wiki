@@ -1,4 +1,4 @@
-# AX3: 3-axis logging accelerometer #
+# AX3 3-axis logging accelerometer / AX6 6-axis logging accelerometer and gyroscope
 
 ![AX3 in puck with band](https://raw.githubusercontent.com/digitalinteraction/openmovement/master/Docs/images/AX3_band.jpg)
 
@@ -6,15 +6,15 @@
 
 ***
 
-The AX3 is an open source, miniature logging accelerometer. It has onboard memory, a microcontroller, a MEMS accelerometer sensor and a real-time clock (RTC). The AX3 was designed for a variety of applications ranging from clinical and health research to human movement science, and is now globally adopted for these applications
+The AX devices are open source, miniature logging sensors: the AX3 for accelerometer-only, and the AX6 for accelerometer and gyroscope.  The devices have onboard memory, a microcontroller, a MEMS sensor and a real-time clock (RTC). The AX devices were designed for a variety of applications ranging from clinical and health research to human movement science, and is now globally adopted for these applications
 
-The AX3 sensor is based on a 16-bit architecture using a PIC microcontroller. The firmware supports a serial based API (over USB port) and logs its data to an open format file (.CWA continuous wave accelerometry). Each file supports the ability to add metadata, record device configurations as well as error detection and single bit error-correction. 
+The AX sensors are based on a 16-bit architecture using a PIC microcontroller. The firmware supports a serial based API (over USB port) and logs its data to an open format file (.CWA continuous wave accelerometry). Each file supports the ability to add metadata, record device configurations as well as error detection and single bit error-correction. 
 
 
 ### Getting Started
 
-* Guide: [AX3 Quick Start Guide](https://github.com/digitalinteraction/openmovement/raw/master/Docs/ax3/AX3%20Quick%20start%20guide.pdf)
-* Software: [AX3-GUI Configuration and Processing Software](https://github.com/digitalinteraction/openmovement/wiki/AX3-GUI)
+* Guide: [AX Quick Start Guide](https://github.com/digitalinteraction/openmovement/raw/master/Docs/ax3/AX3%20Quick%20start%20guide.pdf)
+* Software: [AX-GUI Configuration and Processing Software](https://github.com/digitalinteraction/openmovement/wiki/AX3-GUI)
 
 ### Videos
 
@@ -34,7 +34,8 @@ The AX3 sensor is based on a 16-bit architecture using a PIC microcontroller. Th
 * [AX3 Infant Fabric Band](https://github.com/digitalinteraction/openmovement/tree/master/Mechanical/AX3/AX3%20Fabric%20Band)
 
 ### Availability
-AX3 open source devices are available from Open Movement [**Distributors**](Distributors).
+
+AX3/AX6 open source devices are available from Open Movement [**Distributors**](Distributors).
 
 ***
 ### Case Studies
