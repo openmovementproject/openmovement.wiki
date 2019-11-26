@@ -204,11 +204,14 @@ Captured recordings are stored in a binary format that is not always directly co
 
 This option can be used to transcribe the binary format file into an audio WAVE file (WAV). In this format the data streams are interpolated over the recording duration. This is done via a bi-cubic spline algorithm. 
 The WAV converter re-samples the binary data file produced on-board the
-accelerometer to produces a 4-channel, 16-bit standard WAVE file.  The
+accelerometer to produces a 4-channel (accelerometer-only) or 7-channel (accelerometer and gyroscope), 
+16-bit standard WAVE file.  The
 first three channels correspond to the X-, Y- and Z-axes from the
 accelerometer (and a normalized -1 to 1 value must be scaled by the
 range setting, which can be obtained from the WAV header, with a
-default of 8 for +/- 8g). The fourth channel contains other
+default of 8 for +/- 8 g).
+When exporting with gyroscope data, the next three channels correspond to the X-, Y-, and Z-axes from the gyroscope (and a normalized -1 to 1 value must be scaled by the range setting, which can be obtained from the WAV header, e.g. 2000 for +/- 2000 dps).
+The last channel contains other
 information from the logging device, such as temperature, light and
 battery measurements -- encoded into the 16-bit values.
 
@@ -218,6 +221,16 @@ battery measurements -- encoded into the 16-bit values.
 This operation can be used to convert a binary file into a CSV file format with a fixed sample period; useful for analysis that cannot handle variable sample rates. A bi-cubic interpolation is used to determine timestamps.
 
 >**NOTE**: CSV files of samples are considerably larger than binary counterparts and thus consideration to memory requirements must be given when using them.  Binary WAV files should be preferred where it is possible to use them. 
+
+The output format for accelerometer data is:
+
+```Time,Ax,Ay,Az```
+
+...and for accelerometer/gyroscope data is:
+
+```Time,Ax,Ay,Az,Gx,Gy,Gz```
+
+Accelerometer units are in *g* (=9.81 m/s/s), while gyroscope units are in degrees/second.
 
 
 ### Export Raw CSV
@@ -230,25 +243,25 @@ The following options are available on the __Export Raw Window__
 
 1. **Output File Path**. This is the location where the output file will be placed. The user must have write permission to this location.
 
-2. **Accelerometer Units**. The exporter provides utility to provide either the accelerometer readings as raw sensor values, or in units of 'g' (1g = 9.81 m/s2).
+2. **Accelerometer Units**. The exporter provides utility to provide either the accelerometer readings as raw sensor values, or in units of *g* (=9.81 m/s/s).
 
 3. **Sub-Sample**. Using the __Selector Tool__ in the __Data Preview Window__, a specified data slice can be passed to the export window. The start and end of this slice can be verified in this section of the window.
 
-4. **No Timestamp Information**. Column 1, 2 and 3 of the CSV file will be X, Y, Z accelerometer axis respectively.
+4. **No Timestamp Information**. Column 1, 2 and 3 of the CSV file will be X, Y, Z accelerometer axis respectively. (If exporting Gyro data, columns 4, 5 and 6 will be the X, Y, Z gyroscope axes).
 
 5. **Sample Number** will generate an incrementing number in column 1. Column 2, 3 and 4 will be X, Y, Z accelerometer axis respectively.
 
-6. **Formatted** will generate a timestamps formatted in ISO 8061 format (`YYYY-MM-DD hh:mm:ss.fff`) in column 1. Column 2, 3 and 4 will be X, Y, Z accelerometer axis respectively.
+6. **Formatted** will generate a timestamps formatted in ISO 8061 format (`YYYY-MM-DD hh:mm:ss.fff`) in column 1. Column 2, 3 and 4 will be X, Y, Z accelerometer axis respectively. (If exporting Gyro data, columns 5, 6 and 7 will be the X, Y, Z gyroscope axes).
 
-7. **Seconds (relative to start)** will generate timestamps in seconds relative to the first sample in Column 1. Column 2, 3 and 4 will be X, Y, Z accelerometer axis respectively.
+7. **Seconds (relative to start)** will generate timestamps in seconds relative to the first sample in Column 1. Column 2, 3 and 4 will be X, Y, Z accelerometer axis respectively. (If exporting Gyro data, columns 5, 6 and 7 will be the X, Y, Z gyroscope axes).
 
-8. **Seconds (Unix epoch)** will generate time in Unix format (POSIX time); seconds since epoch of 1st January 1970. Column 2, 3 and 4 will be X, Y, Z accelerometer axis respectively.
+8. **Seconds (Unix epoch)** will generate time in Unix format (POSIX time); seconds since epoch of 1st January 1970. Column 2, 3 and 4 will be X, Y, Z accelerometer axis respectively. (If exporting Gyro data, columns 5, 6 and 7 will be the X, Y, Z gyroscope axes).
 
-9. **Fractional Days (relative to start)** will generate time in fractions of days relative to the first sample. Column 2, 3 and 4 will be X, Y, Z accelerometer axis respectively.
+9. **Fractional Days (relative to start)** will generate time in fractions of days relative to the first sample. Column 2, 3 and 4 will be X, Y, Z accelerometer axis respectively. (If exporting Gyro data, columns 5, 6 and 7 will be the X, Y, Z gyroscope axes).
 
-10. **Fractional Days (Excel)** will generate time in fractions of days since the Microsoft Excel epoch (1st Jan 1900). Column 2, 3 and 4 will be X, Y, Z accelerometer axis respectively.
+10. **Fractional Days (Excel)** will generate time in fractions of days since the Microsoft Excel epoch (1st Jan 1900). Column 2, 3 and 4 will be X, Y, Z accelerometer axis respectively. (If exporting Gyro data, columns 5, 6 and 7 will be the X, Y, Z gyroscope axes).
 
-11. **Fractional Days (Matlab)** will generate time in fractions of days since the Unix epoch (1st Jan 1970). This is the time format Matlab and R use. Column 2, 3 and 4 will be X, Y, Z accelerometer axis respectively.
+11. **Fractional Days (Matlab)** will generate time in fractions of days since the Unix epoch (1st Jan 1970). This is the time format Matlab and R use. Column 2, 3 and 4 will be X, Y, Z accelerometer axis respectively. (If exporting Gyro data, columns 5, 6 and 7 will be the X, Y, Z gyroscope axes).
 
 ## Analysis Toolbar
 
