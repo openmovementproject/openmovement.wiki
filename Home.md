@@ -9,7 +9,7 @@ All artefacts in this project including code, designs, software and analysis scr
 Quick Wiki Links
 ============
 * [**AX3/AX6 Physical Activity Monitor**](http://github.com/digitalinteraction/openmovement/wiki/AX3) and the [**OMGUI Configuration and Analysis Tool**](https://github.com/digitalinteraction/openmovement/wiki/AX3-GUI)
-* [**Hannan Snap Visor**](https://github.com/digitalinteraction/openmovement/blob/master/Mechanical/Hannan%20Snap%20Visor%20-%20COVID19) - *Open source flatpack full face visor for COVID 19*
+* [**Hannan Snap Visor**](https://github.com/digitalinteraction/openmovement/blob/master/Mechanical/Hannan%20Snap%20Visor%20-%20COVID19/README.md) - *Open source flatpack full face visor for COVID 19*
 * [**AX9**](https://github.com/digitalinteraction/openmovement/wiki/AX9) logging IMU with Bluetooth capability (accelerometer, gyro and magnetometer)
 * [**WAX3**](https://github.com/digitalinteraction/openmovement/wiki/WAX3) wireless (802.15.4) streaming accelerometer
 * [**WAX9**](https://github.com/digitalinteraction/openmovement/wiki/WAX9) Bluetooth compatible wireless streaming IMU (accelerometer, gyro, magnetometer)
