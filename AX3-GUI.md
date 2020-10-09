@@ -69,7 +69,7 @@ To remove any existing data that may be stored on the device, ensure the device 
 
 ## Configure the sensor to record
 
-The sensor may be set to record in a variety of ways (covered later in this manual). For default operation, the __Recording Window__ is configured as shown. 
+The sensor may be set to record in a variety of ways (covered later in this manual). For default operation, the __Recording Window__ is configured as shown. (To use the AX6 gyro, configure "Gyro (&pminus; dps)", `2000` as a default).
 
 ![the __Recording Window__](https://raw.githubusercontent.com/digitalinteraction/openmovement/master/Docs/omgui/img/recording_dialogue.jpg "default setting in the Recording Window")
 
@@ -165,7 +165,7 @@ With a device in the __Device Browser Pane__ selected, the buttons on the __Devi
 
 2. **Sampling Frequency.** This is the number of times per second the sensor data will be recorded. For more information on choosing a sample frequency please see the sensor user manual. The default value is 100Hz which is adequate for most human movement studies.
 
-3. **Sampling Range.** This is the maximum value that the sensor will record. For more information on choosing a range please see the sensor manual. The default setting is suitable for most human movement studies.
+3. **Sampling Range.** This is the maximum value that the sensor will record. For more information on choosing a range please see the sensor manual. The default setting is suitable for most human movement studies.  To make gyroscope measurements (AX6 only), configure *Gyro (&pminus; dps)* (`2000` as a default).
 
 4. **Immediately on Disconnect.** In this configuration the sensor will start recording as soon as it is unplugged from the computer.
 
