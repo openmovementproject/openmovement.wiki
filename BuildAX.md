@@ -24,6 +24,8 @@ The devices can be rapidly deployed to enable low cost built environment monitor
 ***
 
 ### Selected Publications
+Mitchell Finnigan, S. et al. Augmenting Audits: Exploring the Role of Sensor Toolkits in Sustainable Buildings Management. Proceedings of the ACM on Interactive, Mobile, Wearable and Ubiquitous Technologies. 1, 2, Article 10. 2017.
+
 Clarke, J., et al. _Pervasive Sensing as a Mechanism for the Effective Control of CHP Plant in Commercial Buildings._ Building Simulation and Optimisation 2014, At UCL, London.
 
 Khan, A., et al. _Occupancy Monitoring using Environmental & Context Sensors and a Hierarchical Analysis Framework._ ACM International Conference on Embedded Systems For Energy-Efficient Buildings, 2014, At Memphis, USA.
