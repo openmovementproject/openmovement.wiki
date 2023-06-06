@@ -13,6 +13,7 @@ The AX sensors are based on a 16-bit architecture using a PIC microcontroller. T
 
 ### Getting Started
 
+* FAQ: [AX FAQ](https://github.com/digitalinteraction/openmovement/blob/master/Docs/ax3/ax3-faq.md) for frequently asked questions
 * Guide: [AX Quick Start Guide](https://github.com/digitalinteraction/openmovement/raw/master/Docs/ax3/AX3%20Quick%20start%20guide.pdf)
 * Software: [AX-GUI Configuration and Processing Software](https://github.com/digitalinteraction/openmovement/wiki/AX3-GUI)
 
