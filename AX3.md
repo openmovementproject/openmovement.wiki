@@ -8,7 +8,9 @@
 
 The AX devices are open source, miniature logging sensors: the AX3 for accelerometer-only, and the AX6 for accelerometer and gyroscope.  The devices have onboard memory, a microcontroller, a MEMS sensor and a real-time clock (RTC). The AX devices were designed for a variety of applications ranging from clinical and health research to human movement science, and is now globally adopted for these applications
 
+<!--
 The AX sensors are based on a 16-bit architecture using a PIC microcontroller. The firmware supports a serial based API (over USB port) and logs its data to an open format file (.CWA continuous wave accelerometry). Each file supports the ability to add metadata, record device configurations as well as error detection and single bit error-correction. 
+-->
 
 
 ### Getting Started
