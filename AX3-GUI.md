@@ -327,7 +327,7 @@ To provide utility of converting accelerometry data into METS for specific popul
 This algorithm is based on that proposed in [2], which takes an abs(SVM-1) values at 80Hz summed over 60 seconds.  Our implementation compares the mean SVM over 60 seconds against 'cut points' which divide the results into time spent in activity levels: sedentary (< 1.5 METS), light (>= 1.5 METS, < 4
 METS), moderate (>= 4 METS, < 7 METS), and vigorous (>=7 METS). The results are summed over user-defined multiples of the 1-minute epoch.
 
-Custom cut-point values can be specified, for example, the ones listed at: [omconvert - cut-points](https://github.com/digitalinteraction/omconvert#cut-points).
+Custom cut-point values can be specified by pasting over the text in the "Model" line.  For example, the cut-point values listed at: [omconvert - cut-points](https://github.com/digitalinteraction/omconvert#cut-points).
 
 
 ## Wear Time Validation (WTV)
