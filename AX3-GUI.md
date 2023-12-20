@@ -15,9 +15,11 @@ This document is intended as a guide to get to grips using the OMGUI software, l
 
 The OMGUI software is available from the open source GitHub repository:
 
-> [![Download OM GUI](https://raw.githubusercontent.com/digitalinteraction/openmovement/master/Docs/omgui/img/download-button.png)](https://github.com/digitalinteraction/openmovement/blob/master/Downloads/AX3/AX3-GUI-43.zip?raw=true) V43 ([revisions](https://github.com/digitalinteraction/openmovement/blob/master/Downloads/AX3/AX3-GUI-revisions.md)), Windows, zipped installer.
+> [![Download OM GUI](https://raw.githubusercontent.com/digitalinteraction/openmovement/master/Docs/omgui/img/download-button.png)](https://github.com/digitalinteraction/openmovement/blob/master/Downloads/AX3/AX3-GUI-45.zip?raw=true) V45 ([revisions](https://github.com/digitalinteraction/openmovement/blob/master/Downloads/AX3/AX3-GUI-revisions.md)), Windows, zipped installer.
 
 <!--
+> [![Download OM GUI](https://raw.githubusercontent.com/digitalinteraction/openmovement/master/Docs/omgui/img/download-button.png)](https://github.com/digitalinteraction/openmovement/blob/master/Downloads/AX3/AX3-GUI-43.zip?raw=true) V43 ([revisions](https://github.com/digitalinteraction/openmovement/blob/master/Downloads/AX3/AX3-GUI-revisions.md)), Windows, zipped installer.
+
 > [![Download OM GUI](https://raw.githubusercontent.com/digitalinteraction/openmovement/master/Docs/omgui/img/download-button.png)](https://github.com/digitalinteraction/openmovement/blob/master/Downloads/AX3/AX3-GUI-37.zip?raw=true) (Windows, zipped executable installer)
 
    * [Release file for AX3 OM GUI V28](https://github.com/digitalinteraction/openmovement/releases/download/AX3-OmGui-v28/AX3-GUI-28.zip)
