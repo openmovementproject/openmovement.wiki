@@ -59,6 +59,8 @@ This section explains how to configure you device with the default settings and 
 
 This section then proceeds to cover downloading data and exporting to a CSV file with timestamps. For more in-depth instructions and explanations, please read the relevant sections of this manual.
 
+> See also: [Open Movement Videos](https://www.youtube.com/user/openmovementncl) for demonstrations on using the software.
+
 
 ## Configure device
 
