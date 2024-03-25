@@ -9,6 +9,8 @@ The [AX3/AX6](AX3) OMGUI Configuration and Analysis Tool is an open source, ligh
 
 This document is intended as a guide to get to grips using the OMGUI software, learn about its features, and serve as a technical reference document.
 
+> For more information on using the AX devices for physical activity research, please see: [AX Devices for Physical Activity Research](https://github.com/digitalinteraction/openmovement/blob/master/Docs/ax3/ax3-research.md)
+
 ---------------------------------------------------
 
 # Downloading and Installing
