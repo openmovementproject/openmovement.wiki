@@ -47,12 +47,12 @@ OmGui can be installed using virtualization software (such as [Parallels](https:
 There is an experimental web-based tool for configuring single devices: [axconfig](https://github.com/digitalinteraction/openmovement-axconfig/blob/master/README.md). 
 
 **Configuration on Linux** (debian, ubuntu).
-1.In the chromium browser, change flags. Use the url:
+1. In the chromium browser, change flags. Use the url:
  `about:flags`
 Enable:
 `Automatic detection of WebUSB-compatible devices`
 `Enable Isolated Web Apps to bypass USB restrictions`
-2. Make the user member of group dialout, and restart X
+2. Make the user member of group dialout, and restart X. 
 3. Configure AX-3 via a serial port (/dev/ttyACM[X]) through the url:
 [https://config.openmovement.dev/](https://config.openmovement.dev/)
 
