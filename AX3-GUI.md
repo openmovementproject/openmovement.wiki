@@ -42,6 +42,8 @@ The OMGUI software uses `My Documents` as a default working folder location, you
 
 # Cross-platform software (including Mac and Linux)
 
+> *See also:* Software for [large-scale deployments](https://github.com/digitalinteraction/openmovement/blob/master/Docs/ax3/ax3-research.md#large-scale-deployments).
+
 OmGui can be installed using virtualization software (such as [Parallels](https://www.parallels.com/) on Mac).
 
 There is an experimental web-based tool for configuring single devices: [axconfig](https://github.com/digitalinteraction/openmovement-axconfig/blob/master/README.md). 
