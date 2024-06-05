@@ -31,7 +31,7 @@ The OMGUI software is available from the open source GitHub repository:
 
 The system requirements for the OMGUI software are a Windows PC with XP SP3 or later operating system and Microsoft .NET Framework v3.5 or later.  To install the software, open the downloaded archive and double-click the executable installer package.  
 
->**NOTE**: Administrator privileges will be required to install software.  The default location for installation is `C:\Program Files` but this can be changed to suit user- or system needs.
+> **Note**: Administrator privileges will be required to install software.  The default location for installation is `C:\Program Files` but this can be changed to suit user- or system needs.  If you have problems installing the software, please see the troubleshooting guide: [Installation](https://github.com/digitalinteraction/openmovement/blob/master/Docs/ax3/ax3-troubleshooting.md#installation)
 
 To connect with a sensor you will need to install the drivers as well as the software. These drivers come packaged with the OMGUI software and are configured to install as default during the installation process. 
 The software has an inbuilt facility to update itself for major releases as well as updating the firmware on connected devices.
@@ -42,7 +42,7 @@ The OMGUI software uses `My Documents` as a default working folder location, you
 
 # Cross-platform software (including Mac and Linux)
 
-> *See also:* Software for [large-scale deployments](https://github.com/digitalinteraction/openmovement/blob/master/Docs/ax3/ax3-research.md#large-scale-deployments).
+> **See also:** Software for [large-scale deployments](https://github.com/digitalinteraction/openmovement/blob/master/Docs/ax3/ax3-research.md#large-scale-deployments).
 
 OmGui can be installed using virtualization software (such as [Parallels](https://www.parallels.com/) on Mac).
 
