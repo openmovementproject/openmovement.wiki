@@ -46,21 +46,13 @@ The OMGUI software uses `My Documents` as a default working folder location, you
 
 OmGui can be installed using virtualization software (such as [Parallels](https://www.parallels.com/) on Mac).
 
-There is an experimental web-based tool for configuring single devices: [axconfig](https://github.com/digitalinteraction/openmovement-axconfig/blob/master/README.md). 
+There is an experimental, cross-platform, web-based tool for configuring single devices: [axconfig](https://github.com/digitalinteraction/openmovement-axconfig/blob/master/README.md). 
 
-**Configuration on Linux** (debian, ubuntu).
-1. In the chromium browser, change flags. Use the url:
- `about:flags`
-Enable:
-`Automatic detection of WebUSB-compatible devices`
-`Enable Isolated Web Apps to bypass USB restrictions`
-2. Make the user member of group dialout, and restart X. 
-3. Configure AX-3 via a serial port (/dev/ttyACM[X]) through the url:
-[https://config.openmovement.dev/](https://config.openmovement.dev/)
-
-Data files can be downloaded by simply by mounting AX-3 as USB-stick and copying (or moving off) the data file `CWA-DATA.CWA` from the devices.  
+Data files can be downloaded by simply by mounting the AX device as USB-stick and copying (or moving off) the data file `CWA-DATA.CWA` from the devices.  
 
 You can process or export the data with [omconvert](https://github.com/digitalinteraction/omconvert/) or [cwa-convert](https://github.com/digitalinteraction/openmovement/blob/master/Software/AX3/cwa-convert/c/README.md).  You can also directly load the data into analysis environments with software such as: [GGIR](https://cran.r-project.org/web/packages/GGIR/index.html), [openmovement-python](https://github.com/digitalinteraction/openmovement-python), [pampro](https://github.com/Thomite/pampro), [MATLAB](https://raw.githubusercontent.com/digitalinteraction/openmovement/master/Software/Analysis/Matlab/readme.txt) or [biobankAccelerometerAnalysis](https://github.com/activityMonitoring/biobankAccelerometerAnalysis).
+
+> **See also:** [Data Analysis](https://github.com/digitalinteraction/openmovement/blob/master/Docs/ax3/ax3-research.md#data-analysis)
 
 
 # Quick Start
