@@ -76,15 +76,21 @@ Connect the device and ensure it appears in the __Device Browser Pane__.
 
 ![device appears in __Device Browser Pane__](https://raw.githubusercontent.com/digitalinteraction/openmovement/master/Docs/omgui/img/device_connected.jpg "device appears in Device Browser Pane")
 
-
-## Clear any existing data
-
-To remove any existing data that may be stored on the device, ensure the device is highlighted in the __Device Browser Pane__ and left click the __Clear__ button in the __Device Toolbar__.
+You may now *Clear* or *Configure to Record* as described in the following sections.
 
 
-## Configure the sensor to record
+### Clear any existing data
 
-The sensor may be set to record in a variety of ways (covered later in this manual). For default operation, the __Recording Window__ is configured as shown. (To use the AX6 gyro, configure "Gyro (&plusmn; dps)", `2000` as a default).
+To remove any existing data that may be stored on the device, ensure the device is highlighted in the upper __Device Browser Pane__ and left click the __Clear__ button in the top-most __Device Toolbar__.
+
+
+### Configure the sensor to record
+
+The sensor may be set to record in a variety of ways (covered later in this manual).  
+
+Ensure the device is highlighted in the upper __Device Browser Pane__ and left click the __Record...__ button in the top-most __Device Toolbar__ (if this is not available, you may need to first *Clear* any unwanted existing data off the device).  
+
+For default operation, the __Recording Window__ is configured as shown. (To use the AX6 gyro, configure "Gyro (&plusmn; dps)", `2000` as a default).
 
 ![the __Recording Window__](https://raw.githubusercontent.com/digitalinteraction/openmovement/master/Docs/omgui/img/recording_dialogue.jpg "default setting in the Recording Window")
 
