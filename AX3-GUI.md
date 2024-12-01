@@ -380,3 +380,38 @@ Plug-ins provide a way for developers to develop their own algorithms in their c
 [1]:http://www.ncbi.nlm.nih.gov/pubmed/21088628
 [2]:http://journals.plos.org/plosone/article?id=10.1371/journal.pone.0022922
 [3]:http://ieeexplore.ieee.org/xpl/articleDetails.jsp?arnumber=5534986
+
+
+## Command-Line Options
+
+There are a number of command-line options for advanced use cases.
+
+It may be easiest to start OmGui with these command-line options set by either creating a batch file (`.bat`/`.cmd`) or by editing (or editing a copy) of a shortcut (`.lnk`) to the *OmGui* executable.
+
+To create a shortcut with command-line options:
+
+1. Select a shortcut file, either:
+
+    * The one placed by the installer, or a copy of it -- by default: `OmGui.lnk`, in the folder: `"%ProgramData%\Microsoft\Windows\Start Menu\Programs\OmGui"`; or
+
+    * Go to the installed program directory (by default, `"%ProgramFiles(x86)%\Open Movement\OM GUI"`), select the executable file `OmGui.exe` and right-click and drag to another location and select *Create shortcuts here*.
+
+2. Right-click the shortcut and select *Show More Options* (Windows 11) / *Properties*, and ensure you are in the *Shortcut* tab.  Edit the *Target* value: keep the existing text (by default, the expansion of: `"%ProgramFiles(x86)%\Open Movement\OM GUI\OmGui.exe"`), and append a single space, and then any of the options below.
+
+Command-line options:
+
+* `-folder <path>` -- Specify the working directory path.
+
+* `-log <filename>` -- Output a copy of the debug log to the specified file.
+
+* `-configlog <filename>` -- Append to a time-stamped log of configuration parameters.
+
+* `-downloadlog <filename>` -- Append to a time-stamped log of downloaded files.
+
+* `-noupdatecheck` -- Do not perform the update check (non-functional in any case).
+
+* `-noreset` -- Do not automatically reset unresponsive devices.
+
+* `-notimecheck` / `-timecheck` -- Do not (or do, the default) check the device clock is ticking on configuration.
+
+* `-uac:[none|ask|always|require]` -- (Advanced) Windows UAC checking options.
